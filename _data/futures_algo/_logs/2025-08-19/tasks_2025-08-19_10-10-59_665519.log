@@ -1,0 +1,20 @@
+2025-08-19 10:11:00.012 | INFO     | candledata:insert_instrument_bulk:60 - ✅ Inserted 4 new rows for NIFTY
+2025-08-19 10:11:00.665 | INFO     | candledata:insert_instrument_bulk:60 - ✅ Inserted 5 new rows for NIFTY21AUG25P24900
+2025-08-19 10:11:01.040 | INFO     | candledata:insert_instrument_bulk:60 - ✅ Inserted 5 new rows for NIFTY21AUG25C24900
+2025-08-19 10:11:01.201 | INFO     | candledata:fetch_data_with_rf_dw:331 - ✅ Inserted NIFTY21AUG25P24900 @ 2025-08-19 10:10:00 RF=85.1 color=purple
+2025-08-19 10:11:01.336 | INFO     | candledata:fetch_data_with_rf_dw:331 - ✅ Inserted NIFTY21AUG25C24900 @ 2025-08-19 10:10:00 RF=109.5 color=purple
+2025-08-19 10:11:11.446 | INFO     | candledata:fetch_data_with_rf_dw:331 - ✅ Inserted NIFTY21AUG25P24900 @ 2025-08-19 10:10:00 RF=85.1 color=purple
+2025-08-19 10:11:11.551 | INFO     | candledata:fetch_data_with_rf_dw:331 - ✅ Inserted NIFTY21AUG25C24900 @ 2025-08-19 10:10:00 RF=109.5 color=purple
+2025-08-19 10:11:21.660 | INFO     | candledata:fetch_data_with_rf_dw:331 - ✅ Inserted NIFTY21AUG25P24900 @ 2025-08-19 10:10:00 RF=85.1 color=purple
+2025-08-19 10:11:21.769 | INFO     | candledata:fetch_data_with_rf_dw:331 - ✅ Inserted NIFTY21AUG25C24900 @ 2025-08-19 10:10:00 RF=109.5 color=purple
+2025-08-19 10:11:31.886 | INFO     | candledata:fetch_data_with_rf_dw:331 - ✅ Inserted NIFTY21AUG25P24900 @ 2025-08-19 10:10:00 RF=85.1 color=purple
+2025-08-19 10:11:31.989 | INFO     | candledata:fetch_data_with_rf_dw:331 - ✅ Inserted NIFTY21AUG25C24900 @ 2025-08-19 10:10:00 RF=109.5 color=purple
+2025-08-19 10:11:42.111 | INFO     | candledata:fetch_data_with_rf_dw:331 - ✅ Inserted NIFTY21AUG25P24900 @ 2025-08-19 10:10:00 RF=85.1 color=purple
+2025-08-19 10:11:42.212 | INFO     | candledata:fetch_data_with_rf_dw:331 - ✅ Inserted NIFTY21AUG25C24900 @ 2025-08-19 10:10:00 RF=109.5 color=purple
+2025-08-19 10:11:52.315 | INFO     | candledata:fetch_data_with_rf_dw:331 - ✅ Inserted NIFTY21AUG25P24900 @ 2025-08-19 10:10:00 RF=85.1 color=purple
+2025-08-19 10:11:52.419 | INFO     | candledata:fetch_data_with_rf_dw:331 - ✅ Inserted NIFTY21AUG25C24900 @ 2025-08-19 10:10:00 RF=109.5 color=purple
+2025-08-19 10:12:02.550 | INFO     | candledata:insert_instrument_data:29 - ✅ Inserted new row for NIFTY21AUG25P24900 at 2025-08-19 10:11:00
+2025-08-19 10:12:02.551 | INFO     | candledata:fetch_data_with_rf_dw:331 - ✅ Inserted NIFTY21AUG25P24900 @ 2025-08-19 10:11:00 RF=85.1 color=purple
+2025-08-19 10:12:02.658 | INFO     | candledata:insert_instrument_data:29 - ✅ Inserted new row for NIFTY21AUG25C24900 at 2025-08-19 10:11:00
+2025-08-19 10:12:02.659 | INFO     | candledata:fetch_data_with_rf_dw:331 - ✅ Inserted NIFTY21AUG25C24900 @ 2025-08-19 10:11:00 RF=109.5 color=purple
+2025-08-19 10:12:12.481 | ERROR    | __main__:run_task:422 - Loop Interrupted : Exiting

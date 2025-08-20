@@ -1,0 +1,3 @@
+2025-08-19 09:37:55.138 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 09:37:55.760 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY21AUG25P24900
+2025-08-19 09:37:56.058 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY21AUG25C24900

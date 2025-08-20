@@ -1,0 +1,7 @@
+2025-08-19 13:00:36.150 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 13:00:36.599 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 13:00:36.605 | INFO     | __main__:run_strategy:96 - initial_order_status = True
+2025-08-19 13:00:36.607 | INFO     | __main__:run_strategy:208 - open_orders=[]
+2025-08-19 13:00:36.607 | INFO     | __main__:run_strategy:243 - Entering main tracking loop until end time: 15:30:00
+2025-08-19 13:00:36.608 | INFO     | __main__:run_strategy:404 - Sleeping for 1 second before next tick...
+2025-08-19 13:00:46.816 | ERROR    | __main__:run_task:459 - Loop Interrupted : Exiting

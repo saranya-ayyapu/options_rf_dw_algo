@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trading Dashboard</title>
+  {% load static %}
+  <!-- <link rel="stylesheet" href="{% static 'styles/dashboard_rf.css' %}" /> -->
+  <link rel="stylesheet" href="{% static 'styles/dashboard_rf.css' %}">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+</head>
+
+<body>
+  <!-- Header -->
+  <div class="header">
+    <div class="logo">
+      <p>RF DW Algo</p>
+    </div>
+    <div class="controls">
+      <div class="theme-switch-wrapper">
+        <label class="theme-switch" for="checkbox">
+          <input type="checkbox" id="checkbox" />
+          <div class="slider round">
+            <i class="fas fa-sun"></i>
+            <i class="fas fa-moon"></i>
+          </div>
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <div class="main-content">
+    <!-- Top Section -->
+    <div class="top-section">
+      <!-- OHLC + RF -->
+      <div class="market-data-card">
+        <div class="card-title">OHLC + RF</div>
+        <table class="data-table" id="ohlc-table">
+          <thead>
+            <tr>
+              <th>Symbol</th>
+              <th>RF Last Updated Time</th>
+              <th>Open</th>
+              <th>High</th>
+              <th>Low</th>
+              <th>Close</th>
+              <th>RF</th>
+              <th>Color</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr id="nifty-row">
+              <td>NIFTY</td>
+              <td id="nifty-time">--</td>
+              <td id="nifty-open">--</td>
+              <td id="nifty-high">--</td>
+              <td id="nifty-low">--</td>
+              <td id="nifty-close">--</td>
+              <td id="nifty-rf">--</td>
+              <td id="nifty-color" style="text-transform: uppercase;">--</td>
+
+            </tr>
+            <tr id="ce-row">
+              <td>ATM CE</td>
+              <td id="ce-time">--</td>
+              <td id="ce-open">--</td>
+              <td id="ce-high">--</td>
+              <td id="ce-low">--</td>
+              <td id="ce-close">--</td>
+              <td id="ce-rf">--</td>
+              <td id="ce-color" style="text-transform: uppercase;">--</td>
+            </tr>
+            <tr id="pe-row">
+              <td>ATM PE</td>
+              <td id="pe-time">--</td>
+              <td id="pe-open">--</td>
+              <td id="pe-high">--</td>
+              <td id="pe-low">--</td>
+              <td id="pe-close">--</td>
+              <td id="pe-rf">--</td>
+              <td id="pe-color" style="text-transform: uppercase;">--</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- MTM + Positions -->
+      <div class="market-data-card">
+        <div class="card-title">Day MTM & Positions</div>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>MTM</th>
+              <th>Realized</th>
+              <th>Unrealized</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td id="day-mtm">--</td>
+              <td id="realized-pnl">--</td>
+              <td id="unrealized-pnl">--</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <!-- <h4>Open Positions</h4> -->
+        <table class="data-table" id="positions-table">
+          <thead>
+            <tr>
+              <th>Symbol</th>
+              <th>Entry Price</th>
+              <th>Qty</th>
+              <th>Current Price</th>
+              <th>Entry Color</th>
+              <th>Current Color</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td colspan="6" style="text-align:center;">No open positions</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Bottom Section -->
+    <div class="bottom-section">
+      <!-- Config -->
+      <div class="config-section">
+        <div class="card-title">Configuration</div>
+
+
+        <form method="post">
+          {% csrf_token %}
+          <div class="form-group">
+            <label>Time Frame</label>
+            <input type="number" name="time_frame" value="{{ config.time_frame }}" />
+
+          </div>
+          <div class="form-group">
+            <label>Start Time </label>
+            <input type="time" name="start_time" value="{{ config.start_time|time:'H:i' }}" />
+          </div>
+          <div class="form-group">
+            <label>End Time</label>
+            <input type="time" name="end_time" value="{{ config.end_time|time:'H:i' }}" />
+          </div>
+          <div class="form-group">
+            <label>Emulation Mode</label>
+            <input type="checkbox" name="emulation" {% if config.emulation %}checked{% endif %} />
+          </div>
+          <button type="submit" class="submit-btn">
+            <i class="fas fa-save"></i> Update Config
+          </button>
+        </form>
+      </div>
+
+      <!-- Orders -->
+      <div class="orders-section">
+        <div class="card-title">Order History (<span id="order-count">0</span>)</div>
+        <!-- <div class="orders-table-container"> -->
+        <table class="order-table">
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Symbol</th>
+              <th>Price</th>
+              <th>Color</th>
+              <th>Qty</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="orders-body">
+            <tr>
+              <td colspan="7" style="text-align:center;">Loading orders...</td>
+            </tr>
+          </tbody>
+        </table>
+
+      </div>
+    </div>
+  </div>
+
+  <script>
+    async function refreshData() {
+      // --- OHLC ---
+      let ohlcRes = await fetch('/ohlc-data/');
+      let ohlc = await ohlcRes.json();
+      function fillRow(prefix, data, lastUpdated) {
+        if (data !== '--' && data.length > 0) {
+          let d = data[data.length - 1]; // latest
+          document.getElementById(prefix + "-time").innerText = lastUpdated;
+          document.getElementById(prefix + "-open").innerText = d.open;
+          document.getElementById(prefix + "-high").innerText = d.high;
+          document.getElementById(prefix + "-low").innerText = d.low;
+          document.getElementById(prefix + "-close").innerText = d.close;
+          document.getElementById(prefix + "-rf").innerText = d.rf;
+          let colorCell = document.getElementById(prefix + "-color");
+          colorCell.innerText = d.color;
+          switch (d.color) {
+            case "purple":
+              colorCell.style.color = "#800080";
+              break;
+            case "blue":
+              colorCell.style.color = "#0074D9";
+              break;
+            default:
+              colorCell.style.color = "";
+          }
+        }
+      }
+      fillRow("nifty", ohlc.nifty_ohlc, ohlc.nifty_last_updated);
+      fillRow("ce", ohlc.ce_ohlc, ohlc.ce_last_updated);
+      fillRow("pe", ohlc.pe_ohlc, ohlc.pe_last_updated);
+
+      // --- MTM + Positions ---
+      let mtmRes = await fetch('/mtm-rf/');
+      let mtm = await mtmRes.json();
+      function setCellValueAndColor(id, value) {
+        const cell = document.getElementById(id);
+        cell.innerText = value;
+        if (typeof value === "number") {
+          cell.style.color = value > 0 ? "green" : value < 0 ? "red" : "";
+        } else {
+          // Try to parse as float if value is string
+          const num = parseFloat(value);
+          if (!isNaN(num)) {
+            cell.style.color = num > 0 ? "green" : num < 0 ? "red" : "";
+          } else {
+            cell.style.color = "";
+          }
+        }
+      }
+      setCellValueAndColor("day-mtm", mtm.mtm);
+      setCellValueAndColor("realized-pnl", mtm.realized_pnl);
+      setCellValueAndColor("unrealized-pnl", mtm.unrealized_pnl);
+
+      let posTable = document.querySelector("#positions-table tbody");
+      posTable.innerHTML = "";
+      if (mtm.position.length === 0) {
+        posTable.innerHTML = `<tr><td colspan="6" style="text-align:center;">No open positions</td></tr>`;
+      } else {
+        mtm.position.forEach(p => {
+          posTable.innerHTML += `<tr>
+            <td>${p.symbol}</td>
+            <td>${p.entry_price}</td>
+            <td>${p.qty}</td>
+            <td>${p.current_price}</td>
+            <td>${p.entry_color}</td>
+            <td>${p.current_color}</td>
+          </tr>`;
+        });
+      }
+
+      // --- Orders ---
+      let orderRes = await fetch('/order-history/');
+      let orders = await orderRes.json();
+      document.getElementById("order-count").innerText = orders.total_count;
+      let orderBody = document.getElementById("orders-body");
+      orderBody.innerHTML = "";
+      orders.orders.forEach(o => {
+        orderBody.innerHTML += `<tr>
+          <td>${o.time}</td>
+          <td>${o.symbol}</td>
+          <td>${o.price}</td>
+          <td>${o.color}</td>
+          <td>${o.qty}</td>
+          <td>${o.status}</td>
+        </tr>`;
+      });
+    }
+
+    // auto refresh every 10s
+    setInterval(refreshData, 10000);
+    refreshData();
+
+    // Dark mode toggle
+    const toggleSwitch = document.querySelector("#checkbox");
+    const currentTheme = localStorage.getItem("theme");
+
+    if (currentTheme) {
+      document.documentElement.setAttribute("data-theme", currentTheme);
+      if (currentTheme === "dark") {
+        toggleSwitch.checked = true;
+      }
+    }
+
+    function switchTheme(e) {
+      if (e.target.checked) {
+        document.documentElement.setAttribute("data-theme", "dark");
+        localStorage.setItem("theme", "dark");
+      } else {
+        document.documentElement.setAttribute("data-theme", "light");
+        localStorage.setItem("theme", "light");
+      }
+    }
+
+    toggleSwitch.addEventListener("change", switchTheme);
+
+  </script>
+</body>
+
+</html>

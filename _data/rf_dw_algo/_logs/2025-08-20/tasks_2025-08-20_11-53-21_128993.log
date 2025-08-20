@@ -1,0 +1,72 @@
+2025-08-20 11:53:21.514 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:53:22.521 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY21AUG25P24950
+2025-08-20 11:53:22.881 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY21AUG25C24950
+2025-08-20 11:53:24.171 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:53:24.624 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:53:24.625 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 11:53:24.630 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 11:53:24.630 | INFO     | __main__:run_strategy:208 - tracking open orders....
+2025-08-20 11:53:30.522 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:53:32.318 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:53:32.319 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 11:53:32.324 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 11:53:32.325 | INFO     | __main__:run_strategy:208 - tracking open orders....
+2025-08-20 11:53:40.797 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:53:41.452 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:53:41.491 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 11:53:41.496 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 11:53:41.496 | INFO     | __main__:run_strategy:208 - tracking open orders....
+2025-08-20 11:53:47.037 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:53:47.961 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:53:47.963 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 11:53:47.966 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 11:53:47.966 | INFO     | __main__:run_strategy:208 - tracking open orders....
+2025-08-20 11:53:53.449 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:53:53.993 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:53:53.996 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 11:53:54.003 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 11:53:54.004 | INFO     | __main__:run_strategy:208 - tracking open orders....
+2025-08-20 11:53:59.812 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:54:01.221 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 11:54:01.228 | INFO     | __main__:run_strategy:90 - Timestamps not aligned: idx=2025-08-20 11:53:00, ce=2025-08-20 11:52:00, pe=2025-08-20 11:52:00
+2025-08-20 11:54:06.821 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:54:07.295 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:54:07.296 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 11:54:07.301 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 11:54:07.301 | INFO     | __main__:run_strategy:208 - tracking open orders....
+2025-08-20 11:54:12.942 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:54:13.423 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:54:13.424 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 11:54:13.430 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 11:54:13.430 | INFO     | __main__:run_strategy:208 - tracking open orders....
+2025-08-20 11:54:18.956 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:54:20.007 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:54:20.009 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 11:54:20.016 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 11:54:20.017 | INFO     | __main__:run_strategy:208 - tracking open orders....
+2025-08-20 11:54:25.573 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:54:26.113 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:54:26.114 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 11:54:26.119 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 11:54:26.120 | INFO     | __main__:run_strategy:208 - tracking open orders....
+2025-08-20 11:54:32.600 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:54:33.568 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:54:33.570 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 11:54:33.576 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 11:54:33.576 | INFO     | __main__:run_strategy:208 - tracking open orders....
+2025-08-20 11:54:39.636 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:54:40.366 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:54:40.368 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 11:54:40.378 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 11:54:40.379 | INFO     | __main__:run_strategy:208 - tracking open orders....
+2025-08-20 11:54:46.638 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:54:47.322 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:54:47.324 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 11:54:47.334 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 11:54:47.334 | INFO     | __main__:run_strategy:208 - tracking open orders....
+2025-08-20 11:54:52.866 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:54:53.443 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:54:53.445 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 11:54:53.453 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 11:54:53.454 | INFO     | __main__:run_strategy:208 - tracking open orders....
+2025-08-20 11:54:56.002 | ERROR    | __main__:run_task:484 - Loop Interrupted : Exiting

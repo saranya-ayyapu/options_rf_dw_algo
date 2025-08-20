@@ -1,0 +1,2 @@
+2025-08-19 11:52:34.713 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 11:52:35.377 | ERROR    | __main__:run_task:453 - Loop Interrupted : Exiting

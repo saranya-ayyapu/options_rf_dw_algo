@@ -1,0 +1,13 @@
+2025-08-19 11:52:55.679 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 11:52:56.404 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY21AUG25P24900
+2025-08-19 11:52:56.769 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY21AUG25C24900
+2025-08-19 11:52:57.134 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 11:52:57.623 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 11:52:57.629 | INFO     | __main__:run_strategy:96 - initial_order_status = True
+2025-08-19 11:52:57.631 | INFO     | __main__:run_strategy:237 - Entering main tracking loop until end time: 15:30:00
+2025-08-19 11:52:57.632 | INFO     | __main__:run_strategy:398 - Sleeping for 1 second before next tick...
+2025-08-19 11:53:09.442 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 11:53:09.447 | INFO     | __main__:run_strategy:96 - initial_order_status = True
+2025-08-19 11:53:09.448 | INFO     | __main__:run_strategy:237 - Entering main tracking loop until end time: 15:30:00
+2025-08-19 11:53:09.449 | INFO     | __main__:run_strategy:398 - Sleeping for 1 second before next tick...
+2025-08-19 11:53:19.312 | ERROR    | __main__:run_task:453 - Loop Interrupted : Exiting

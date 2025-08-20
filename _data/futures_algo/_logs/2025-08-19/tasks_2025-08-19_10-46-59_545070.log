@@ -1,0 +1,18 @@
+2025-08-19 10:46:59.867 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 10:47:00.462 | INFO     | candledata:insert_instrument_bulk:60 - ✅ Inserted 1 new rows for NIFTY21AUG25P24900
+2025-08-19 10:47:00.812 | INFO     | candledata:insert_instrument_bulk:60 - ✅ Inserted 1 new rows for NIFTY21AUG25C24900
+2025-08-19 10:47:00.915 | INFO     | candledata:fetch_data_with_rf_dw:331 - ✅ Inserted NIFTY21AUG25P24900 @ 2025-08-19 10:46:00 RF=75.98 color=purple
+2025-08-19 10:47:01.178 | INFO     | candledata:insert_instrument_bulk:60 - ✅ Inserted 1 new rows for NIFTY
+2025-08-19 10:47:01.297 | INFO     | candledata:fetch_data_with_rf_dw:331 - ✅ Inserted NIFTY21AUG25C24900 @ 2025-08-19 10:46:00 RF=106.26 color=purple
+2025-08-19 10:47:01.668 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 10:47:01.676 | INFO     | __main__:run_strategy:94 - initial_order_status=True
+2025-08-19 10:47:01.678 | INFO     | __main__:run_strategy:229 - Entering main tracking loop until end time: 15:30:00
+2025-08-19 10:47:01.680 | INFO     | __main__:run_strategy:387 - Sleeping for 1 second before next tick...
+2025-08-19 10:47:12.794 | INFO     | candledata:fetch_data_with_rf_dw:331 - ✅ Inserted NIFTY21AUG25P24900 @ 2025-08-19 10:46:00 RF=75.98 color=purple
+2025-08-19 10:47:13.129 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 10:47:13.255 | INFO     | candledata:fetch_data_with_rf_dw:331 - ✅ Inserted NIFTY21AUG25C24900 @ 2025-08-19 10:46:00 RF=106.26 color=purple
+2025-08-19 10:47:13.588 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 10:47:13.594 | INFO     | __main__:run_strategy:94 - initial_order_status=True
+2025-08-19 10:47:13.595 | INFO     | __main__:run_strategy:229 - Entering main tracking loop until end time: 15:30:00
+2025-08-19 10:47:13.596 | INFO     | __main__:run_strategy:387 - Sleeping for 1 second before next tick...
+2025-08-19 10:47:18.711 | ERROR    | __main__:run_task:442 - Loop Interrupted : Exiting

@@ -1,0 +1,10 @@
+2025-08-20 11:39:47.832 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:39:51.160 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:39:51.165 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 11:40:09.470 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:40:09.475 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 11:40:20.926 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:40:30.957 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:40:30.961 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 11:40:45.820 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:40:51.784 | ERROR    | __main__:run_task:481 - Loop Interrupted : Exiting

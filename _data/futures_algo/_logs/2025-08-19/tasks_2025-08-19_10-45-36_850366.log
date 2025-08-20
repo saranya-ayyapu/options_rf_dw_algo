@@ -1,0 +1,42 @@
+2025-08-19 10:45:37.257 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 10:45:38.238 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY21AUG25P24900
+2025-08-19 10:45:38.571 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY21AUG25C24900
+2025-08-19 10:45:38.699 | INFO     | candledata:fetch_data_with_rf_dw:331 - ✅ Inserted NIFTY21AUG25P24900 @ 2025-08-19 10:44:00 RF=78.33 color=purple
+2025-08-19 10:45:39.082 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 10:45:39.254 | INFO     | candledata:fetch_data_with_rf_dw:331 - ✅ Inserted NIFTY21AUG25C24900 @ 2025-08-19 10:44:00 RF=106.25 color=purple
+2025-08-19 10:45:39.571 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 10:45:39.591 | INFO     | __main__:run_strategy:229 - Entering main tracking loop until end time: 15:30:00
+2025-08-19 10:45:39.594 | INFO     | __main__:run_strategy:387 - Sleeping for 1 second before next tick...
+2025-08-19 10:45:50.736 | INFO     | candledata:fetch_data_with_rf_dw:331 - ✅ Inserted NIFTY21AUG25P24900 @ 2025-08-19 10:44:00 RF=78.33 color=purple
+2025-08-19 10:45:51.128 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 10:45:51.276 | INFO     | candledata:fetch_data_with_rf_dw:331 - ✅ Inserted NIFTY21AUG25C24900 @ 2025-08-19 10:44:00 RF=106.25 color=purple
+2025-08-19 10:45:51.613 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 10:45:51.619 | INFO     | __main__:run_strategy:229 - Entering main tracking loop until end time: 15:30:00
+2025-08-19 10:45:51.620 | INFO     | __main__:run_strategy:387 - Sleeping for 1 second before next tick...
+2025-08-19 10:46:02.750 | INFO     | candledata:insert_instrument_data:29 - ✅ Inserted new row for NIFTY21AUG25P24900 at 2025-08-19 10:45:00
+2025-08-19 10:46:02.750 | INFO     | candledata:fetch_data_with_rf_dw:331 - ✅ Inserted NIFTY21AUG25P24900 @ 2025-08-19 10:45:00 RF=78.2 color=purple
+2025-08-19 10:46:03.058 | INFO     | candledata:insert_instrument_bulk:60 - ✅ Inserted 1 new rows for NIFTY
+2025-08-19 10:46:03.184 | INFO     | candledata:insert_instrument_data:29 - ✅ Inserted new row for NIFTY21AUG25C24900 at 2025-08-19 10:45:00
+2025-08-19 10:46:03.184 | INFO     | candledata:fetch_data_with_rf_dw:331 - ✅ Inserted NIFTY21AUG25C24900 @ 2025-08-19 10:45:00 RF=106.25 color=purple
+2025-08-19 10:46:03.602 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 10:46:03.610 | INFO     | __main__:run_strategy:229 - Entering main tracking loop until end time: 15:30:00
+2025-08-19 10:46:03.611 | INFO     | __main__:run_strategy:387 - Sleeping for 1 second before next tick...
+2025-08-19 10:46:14.738 | INFO     | candledata:fetch_data_with_rf_dw:331 - ✅ Inserted NIFTY21AUG25P24900 @ 2025-08-19 10:45:00 RF=77.18 color=purple
+2025-08-19 10:46:15.087 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 10:46:15.218 | INFO     | candledata:fetch_data_with_rf_dw:331 - ✅ Inserted NIFTY21AUG25C24900 @ 2025-08-19 10:45:00 RF=106.25 color=purple
+2025-08-19 10:46:15.553 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 10:46:15.562 | INFO     | __main__:run_strategy:229 - Entering main tracking loop until end time: 15:30:00
+2025-08-19 10:46:15.563 | INFO     | __main__:run_strategy:387 - Sleeping for 1 second before next tick...
+2025-08-19 10:46:26.848 | INFO     | candledata:fetch_data_with_rf_dw:331 - ✅ Inserted NIFTY21AUG25P24900 @ 2025-08-19 10:45:00 RF=77.18 color=purple
+2025-08-19 10:46:27.449 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 10:46:27.648 | INFO     | candledata:fetch_data_with_rf_dw:331 - ✅ Inserted NIFTY21AUG25C24900 @ 2025-08-19 10:45:00 RF=106.25 color=purple
+2025-08-19 10:46:28.052 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 10:46:28.067 | INFO     | __main__:run_strategy:229 - Entering main tracking loop until end time: 15:30:00
+2025-08-19 10:46:28.070 | INFO     | __main__:run_strategy:387 - Sleeping for 1 second before next tick...
+2025-08-19 10:46:39.212 | INFO     | candledata:fetch_data_with_rf_dw:331 - ✅ Inserted NIFTY21AUG25P24900 @ 2025-08-19 10:45:00 RF=77.18 color=purple
+2025-08-19 10:46:39.506 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 10:46:39.644 | INFO     | candledata:fetch_data_with_rf_dw:331 - ✅ Inserted NIFTY21AUG25C24900 @ 2025-08-19 10:45:00 RF=106.25 color=purple
+2025-08-19 10:46:39.956 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 10:46:39.964 | INFO     | __main__:run_strategy:229 - Entering main tracking loop until end time: 15:30:00
+2025-08-19 10:46:39.966 | INFO     | __main__:run_strategy:387 - Sleeping for 1 second before next tick...
+2025-08-19 10:46:44.362 | ERROR    | __main__:run_task:442 - Loop Interrupted : Exiting

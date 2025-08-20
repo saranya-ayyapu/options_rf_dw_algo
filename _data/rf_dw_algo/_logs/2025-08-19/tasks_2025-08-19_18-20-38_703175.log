@@ -1,0 +1,25 @@
+2025-08-19 18:20:39.058 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 18:20:39.751 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY21AUG25P24900
+2025-08-19 18:20:40.186 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY21AUG25C24900
+2025-08-19 18:20:40.965 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 18:20:41.591 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 18:20:41.597 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-19 18:20:41.598 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 03:30:00
+2025-08-19 18:20:41.599 | INFO     | modules.square_off_short:exit_from_all_trades:78 - Exiting all trades
+2025-08-19 18:20:41.709 | INFO     | modules.square_off_short:exit_from_all_trades:113 - Auto_square :row['tradingsymbol']='NIFTY21AUG25P24900', row['entry_order_id']='24121114455682'
+2025-08-19 18:20:41.743 | INFO     | modules.buy_sell_instrument:buy_instrument:14 - Placing buy order for NIFTY21AUG25P24900 (flattrade)
+2025-08-19 18:20:41.751 | DEBUG    | rf_app.utils:update_orders_df:377 - Order Book After Update : 
+2025-08-19 18:20:41.752 | DEBUG    | modules.buy_sell_instrument:buy_instrument:26 - Buy order placed successfully.
+2025-08-19 18:20:41.753 | INFO     | modules.square_off_short:exit_from_all_trades:194 - current order ----------
+2025-08-19 18:20:41.760 | INFO     | modules.square_off_short:update_insert_order_status:72 - insert : {'order_id': '24121114455776', 'order_timestamp': Timestamp('2025-08-19 18:20:41'), 'exchange_timestamp': Timestamp('2025-08-19 18:20:41'), 'tradingsymbol': 'NIFTY21AUG25P24900', 'order_type': 'MKT', 'transaction_type': 'BUY', 'quantity': np.int64(75), 'sl': np.float64(0.0), 'price': 37.4, 't1': np.float64(0.0), 'pnl': np.float64(0.0), 'status': 'CANCELLED', 'remark': 'auto_square_off'}
+2025-08-19 18:20:52.770 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 18:20:53.211 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 18:20:53.216 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-19 18:20:53.216 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 03:30:00
+2025-08-19 18:20:53.217 | INFO     | modules.square_off_short:exit_from_all_trades:78 - Exiting all trades
+2025-08-19 18:21:03.701 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 18:21:04.138 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 18:21:04.143 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-19 18:21:04.143 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 03:30:00
+2025-08-19 18:21:04.144 | INFO     | modules.square_off_short:exit_from_all_trades:78 - Exiting all trades
+2025-08-19 18:21:06.439 | ERROR    | __main__:run_task:461 - Loop Interrupted : Exiting

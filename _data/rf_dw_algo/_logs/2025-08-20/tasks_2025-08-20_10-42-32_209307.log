@@ -1,0 +1,17 @@
+2025-08-20 10:42:34.955 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:42:35.786 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:42:35.800 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:42:35.805 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:42:35.806 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:42:35.809 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:42:35.810 | INFO     | __main__:run_strategy:281 - signal ='PE SELL'
+2025-08-20 10:42:35.816 | INFO     | modules.buy_sell_instrument:sell_instrument:36 - Placing sell order for NIFTY21AUG25P24950 (flattrade)
+2025-08-20 10:42:35.849 | DEBUG    | rf_app.utils:update_orders_df:377 - Order Book After Update : 
+2025-08-20 10:42:35.852 | DEBUG    | modules.buy_sell_instrument:sell_instrument:44 - Sell order placed successfully.
+2025-08-20 10:42:35.862 | INFO     | __main__:run_strategy:393 - Re-entry sell MARKET order placed for pe pe_symbol='NIFTY21AUG25P24950' | pe_token ='47222' at pe['close']=43.0 | quantity=75 | idx_color='blue', ce_color='blue', pe_color='purple'
+2025-08-20 10:42:35.863 | INFO     | modules.buy_sell_instrument:buy_instrument:14 - Placing buy order for NIFTY21AUG25P24950 (flattrade)
+2025-08-20 10:42:35.869 | DEBUG    | rf_app.utils:update_orders_df:377 - Order Book After Update : 
+2025-08-20 10:42:35.870 | DEBUG    | modules.buy_sell_instrument:buy_instrument:26 - Buy order placed successfully.
+2025-08-20 10:42:35.872 | INFO     | __main__:run_strategy:417 - Re-entry BUY MARKET order placed for pe pe_symbol='NIFTY21AUG25P24950' | status = OPEN | pe_token ='47222' at pe['close']=43.0 | quantity=75 | idx_color='blue', ce_color='blue', pe_color='purple'
+2025-08-20 10:42:35.872 | INFO     | __main__:run_strategy:421 - Sleeping for 1 second before next tick...
+2025-08-20 10:42:36.897 | ERROR    | __main__:run_task:477 - Loop Interrupted : Exiting

@@ -1,0 +1,5 @@
+2025-08-19 09:23:01.067 | INFO     | candledata:insert_instrument_bulk:53 - ✅ Inserted 1 new rows for NIFTY
+2025-08-19 09:23:01.500 | INFO     | candledata:get_atm_strikes_and_past_data:216 - atm strikes are:
+2025-08-19 09:23:01.836 | INFO     | candledata:insert_instrument_bulk:53 - ✅ Inserted 1 new rows for NIFTY21AUG25P24900
+2025-08-19 09:23:02.159 | INFO     | candledata:insert_instrument_bulk:53 - ✅ Inserted 1 new rows for NIFTY21AUG25C24900
+2025-08-19 09:23:02.355 | ERROR    | __main__:run_task:420 - Loop Interrupted : Exiting

@@ -1,0 +1,106 @@
+2025-08-19 18:17:37.911 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 18:17:39.075 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY21AUG25P24900
+2025-08-19 18:17:39.848 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY21AUG25C24900
+2025-08-19 18:17:40.326 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 18:17:40.781 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 18:17:40.785 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-19 18:17:40.786 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 03:30:00
+2025-08-19 18:17:40.787 | INFO     | modules.square_off_short:exit_from_all_trades:78 - Exiting all trades
+2025-08-19 18:17:40.910 | INFO     | modules.square_off_short:exit_from_all_trades:113 - Auto_square :row['tradingsymbol']='NIFTY21AUG25P24900', row['entry_order_id']='24121114455682'
+2025-08-19 18:17:40.947 | INFO     | modules.buy_sell_instrument:buy_instrument:14 - Placing buy order for NIFTY21AUG25P24900 (flattrade)
+2025-08-19 18:17:40.960 | DEBUG    | rf_app.utils:update_orders_df:377 - Order Book After Update : 
+2025-08-19 18:17:40.960 | DEBUG    | modules.buy_sell_instrument:buy_instrument:26 - Buy order placed successfully.
+2025-08-19 18:17:40.961 | ERROR    | modules.square_off_short:exit_from_all_trades:233 - single positional indexer is out-of-bounds
+Traceback (most recent call last):
+
+  File "D:\rf_dw\tasks.py", line 466, in <module>
+    run_task()
+    └ <function run_task at 0x0000029E20526A20>
+
+  File "D:\rf_dw\tasks.py", line 457, in run_task
+    run_strategy("NIFTY")
+    └ <function run_strategy at 0x0000029E205268E0>
+
+  File "D:\rf_dw\tasks.py", line 413, in run_strategy
+    exit_from_all_trades(index, is_emulated, signal_name="auto_square_off", init=True)
+    │                    │      └ True
+    │                    └ 'NIFTY'
+    └ <function exit_from_all_trades at 0x0000029E20526660>
+
+> File "D:\rf_dw\modules\square_off_short.py", line 191, in exit_from_all_trades
+    current_order = orders_df[orders_df['order_id']==row['exit_order_id']].iloc[-1]
+                    │         │                      └ id                                                                   1
+                    │         │                        entry_time                                         202...
+                    │         └    id        order_id     order_timestamp  exchange_timestamp  ...   t1  pnl    status                          remark
+                    │           0   1 ...
+                    └    id        order_id     order_timestamp  exchange_timestamp  ...   t1  pnl    status                          remark
+                      0   1 ...
+
+  File "D:\rf_dw\venv\Lib\site-packages\pandas\core\indexing.py", line 1191, in __getitem__
+    return self._getitem_axis(maybe_callable, axis=axis)
+           │    │             │                    └ 0
+           │    │             └ -1
+           │    └ <function _iLocIndexer._getitem_axis at 0x0000029E1F1B9580>
+           └ <pandas.core.indexing._iLocIndexer object at 0x0000029E20537CA0>
+  File "D:\rf_dw\venv\Lib\site-packages\pandas\core\indexing.py", line 1752, in _getitem_axis
+    self._validate_integer(key, axis)
+    │    │                 │    └ 0
+    │    │                 └ -1
+    │    └ <function _iLocIndexer._validate_integer at 0x0000029E1F1B93A0>
+    └ <pandas.core.indexing._iLocIndexer object at 0x0000029E20537CA0>
+  File "D:\rf_dw\venv\Lib\site-packages\pandas\core\indexing.py", line 1685, in _validate_integer
+    raise IndexError("single positional indexer is out-of-bounds")
+
+IndexError: single positional indexer is out-of-bounds
+2025-08-19 18:17:56.444 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 18:17:56.895 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 18:17:56.899 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-19 18:17:56.900 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 03:30:00
+2025-08-19 18:17:56.900 | INFO     | modules.square_off_short:exit_from_all_trades:78 - Exiting all trades
+2025-08-19 18:17:56.989 | INFO     | modules.square_off_short:exit_from_all_trades:113 - Auto_square :row['tradingsymbol']='NIFTY21AUG25P24900', row['entry_order_id']='24121114455682'
+2025-08-19 18:17:57.069 | INFO     | modules.buy_sell_instrument:buy_instrument:14 - Placing buy order for NIFTY21AUG25P24900 (flattrade)
+2025-08-19 18:17:57.072 | DEBUG    | rf_app.utils:update_orders_df:377 - Order Book After Update : 
+2025-08-19 18:17:57.072 | DEBUG    | modules.buy_sell_instrument:buy_instrument:26 - Buy order placed successfully.
+2025-08-19 18:17:57.073 | ERROR    | modules.square_off_short:exit_from_all_trades:233 - single positional indexer is out-of-bounds
+Traceback (most recent call last):
+
+  File "D:\rf_dw\tasks.py", line 466, in <module>
+    run_task()
+    └ <function run_task at 0x0000029E20526A20>
+
+  File "D:\rf_dw\tasks.py", line 457, in run_task
+    run_strategy("NIFTY")
+    └ <function run_strategy at 0x0000029E205268E0>
+
+  File "D:\rf_dw\tasks.py", line 413, in run_strategy
+    exit_from_all_trades(index, is_emulated, signal_name="auto_square_off", init=True)
+    │                    │      └ True
+    │                    └ 'NIFTY'
+    └ <function exit_from_all_trades at 0x0000029E20526660>
+
+> File "D:\rf_dw\modules\square_off_short.py", line 191, in exit_from_all_trades
+    current_order = orders_df[orders_df['order_id']==row['exit_order_id']].iloc[-1]
+                    │         │                      └ id                                                                   1
+                    │         │                        entry_time                                         202...
+                    │         └    id        order_id     order_timestamp  exchange_timestamp  ...   t1  pnl    status                          remark
+                    │           0   1 ...
+                    └    id        order_id     order_timestamp  exchange_timestamp  ...   t1  pnl    status                          remark
+                      0   1 ...
+
+  File "D:\rf_dw\venv\Lib\site-packages\pandas\core\indexing.py", line 1191, in __getitem__
+    return self._getitem_axis(maybe_callable, axis=axis)
+           │    │             │                    └ 0
+           │    │             └ -1
+           │    └ <function _iLocIndexer._getitem_axis at 0x0000029E1F1B9580>
+           └ <pandas.core.indexing._iLocIndexer object at 0x0000029E20701220>
+  File "D:\rf_dw\venv\Lib\site-packages\pandas\core\indexing.py", line 1752, in _getitem_axis
+    self._validate_integer(key, axis)
+    │    │                 │    └ 0
+    │    │                 └ -1
+    │    └ <function _iLocIndexer._validate_integer at 0x0000029E1F1B93A0>
+    └ <pandas.core.indexing._iLocIndexer object at 0x0000029E20701220>
+  File "D:\rf_dw\venv\Lib\site-packages\pandas\core\indexing.py", line 1685, in _validate_integer
+    raise IndexError("single positional indexer is out-of-bounds")
+
+IndexError: single positional indexer is out-of-bounds
+2025-08-19 18:18:09.018 | ERROR    | __main__:run_task:461 - Loop Interrupted : Exiting

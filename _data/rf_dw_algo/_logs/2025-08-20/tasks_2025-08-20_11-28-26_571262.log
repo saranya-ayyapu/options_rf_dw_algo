@@ -1,0 +1,26 @@
+2025-08-20 11:28:38.074 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:28:40.734 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 11:28:40.739 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 11:28:40.742 | INFO     | __main__:run_strategy:209 - open_orders=[<Holdings: 43>, <Holdings: 42>]
+2025-08-20 11:28:40.742 | INFO     | __main__:run_strategy:212 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =38.5 | order.entry_time =datetime.datetime(2025, 8, 20, 11, 24, 23)
+2025-08-20 11:28:40.743 | INFO     | __main__:run_strategy:219 - candle_data['color']='purple'
+2025-08-20 11:28:40.744 | INFO     | __main__:run_strategy:221 - order.entry_color ='blue'
+2025-08-20 11:28:40.744 | INFO     | __main__:run_strategy:224 - Color changed for NIFTY21AUG25P24950, exiting position...
+2025-08-20 11:28:40.749 | INFO     | __main__:run_strategy:239 - order.tradingsymbol='NIFTY21AUG25P24950' BUY ORDER CLOSED candle_data['color']='purple' | status='CLOSED' | order.token ='47222' at candle_data['close']=38.5 | quantity=75
+2025-08-20 11:28:40.749 | INFO     | __main__:run_strategy:212 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =38.5 | order.entry_time =datetime.datetime(2025, 8, 20, 11, 24, 10)
+2025-08-20 11:28:40.751 | INFO     | __main__:run_strategy:219 - candle_data['color']='purple'
+2025-08-20 11:28:40.751 | INFO     | __main__:run_strategy:221 - order.entry_color ='blue'
+2025-08-20 11:28:40.751 | INFO     | __main__:run_strategy:224 - Color changed for NIFTY21AUG25P24950, exiting position...
+2025-08-20 11:28:40.753 | INFO     | __main__:run_strategy:239 - order.tradingsymbol='NIFTY21AUG25P24950' BUY ORDER CLOSED candle_data['color']='purple' | status='CLOSED' | order.token ='47222' at candle_data['close']=38.5 | quantity=75
+2025-08-20 11:28:40.753 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 11:28:40.755 | INFO     | __main__:run_strategy:293 - signal ='PE SELL'
+2025-08-20 11:28:40.755 | INFO     | modules.buy_sell_instrument:sell_instrument:36 - Placing sell order for NIFTY21AUG25P24950 (flattrade)
+2025-08-20 11:28:40.766 | DEBUG    | rf_app.utils:update_orders_df:377 - Order Book After Update : 
+2025-08-20 11:28:40.766 | DEBUG    | modules.buy_sell_instrument:sell_instrument:44 - Sell order placed successfully.
+2025-08-20 11:28:40.772 | INFO     | __main__:run_strategy:391 - Re-entry sell MARKET order placed for pe pe_symbol='NIFTY21AUG25P24950' | pe_token ='47222' at pe['close']=38.5 | quantity=75 | idx_color='blue', ce_color='blue', pe_color='purple'
+2025-08-20 11:28:40.773 | INFO     | modules.buy_sell_instrument:buy_instrument:14 - Placing buy order for NIFTY21AUG25P24950 (flattrade)
+2025-08-20 11:28:40.776 | DEBUG    | rf_app.utils:update_orders_df:377 - Order Book After Update : 
+2025-08-20 11:28:40.776 | DEBUG    | modules.buy_sell_instrument:buy_instrument:26 - Buy order placed successfully.
+2025-08-20 11:28:40.777 | INFO     | __main__:run_strategy:415 - Re-entry BUY MARKET order placed for pe pe_symbol='NIFTY21AUG25P24950' | status = OPEN | pe_token ='47222' at pe['close']=38.5 | quantity=75 | idx_color='blue', ce_color='blue', pe_color='purple'
+2025-08-20 11:28:40.778 | INFO     | __main__:run_strategy:419 - Sleeping for 1 second before next tick...
+2025-08-20 11:28:52.845 | ERROR    | __main__:run_task:475 - Loop Interrupted : Exiting

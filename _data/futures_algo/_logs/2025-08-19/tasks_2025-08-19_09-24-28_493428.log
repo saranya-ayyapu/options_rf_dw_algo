@@ -1,0 +1,4 @@
+2025-08-19 09:24:28.802 | INFO     | candledata:insert_instrument_bulk:53 - ✅ Inserted 1 new rows for NIFTY
+2025-08-19 09:24:28.803 | INFO     | rf_app.utils:validate_trading_start_time:431 - Script will auto start in 1 minutes and 6 seconds
+2025-08-19 09:24:29.804 | INFO     | rf_app.utils:validate_trading_start_time:431 - Script will auto start in 1 minutes and 5 seconds
+2025-08-19 09:24:30.804 | INFO     | rf_app.utils:validate_trading_start_time:431 - Script will auto start in 1 minutes and 4 seconds

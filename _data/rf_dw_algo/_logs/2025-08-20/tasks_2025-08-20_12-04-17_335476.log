@@ -1,0 +1,5 @@
+2025-08-20 12:04:20.039 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:04:20.629 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:04:20.630 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:04:20.637 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:04:20.638 | INFO     | __main__:run_strategy:208 - tracking open orders....

@@ -1,0 +1,28 @@
+2025-08-19 09:15:13.346 | INFO     | __main__:run_task:399 - Date is not today!, Drop all table
+2025-08-19 09:15:13.807 | INFO     | candledata:insert_instrument_bulk:43 - ✅ Inserted 1505 rows into empty table for NIFTY
+2025-08-19 09:15:13.808 | INFO     | rf_app.utils:validate_trading_start_time:431 - Script will auto start in 0 minutes and 21 seconds
+2025-08-19 09:15:14.809 | INFO     | rf_app.utils:validate_trading_start_time:431 - Script will auto start in 0 minutes and 20 seconds
+2025-08-19 09:15:15.810 | INFO     | rf_app.utils:validate_trading_start_time:431 - Script will auto start in 0 minutes and 19 seconds
+2025-08-19 09:15:16.810 | INFO     | rf_app.utils:validate_trading_start_time:431 - Script will auto start in 0 minutes and 18 seconds
+2025-08-19 09:15:17.812 | INFO     | rf_app.utils:validate_trading_start_time:431 - Script will auto start in 0 minutes and 17 seconds
+2025-08-19 09:15:18.813 | INFO     | rf_app.utils:validate_trading_start_time:431 - Script will auto start in 0 minutes and 16 seconds
+2025-08-19 09:15:19.814 | INFO     | rf_app.utils:validate_trading_start_time:431 - Script will auto start in 0 minutes and 15 seconds
+2025-08-19 09:15:20.815 | INFO     | rf_app.utils:validate_trading_start_time:431 - Script will auto start in 0 minutes and 14 seconds
+2025-08-19 09:15:21.815 | INFO     | rf_app.utils:validate_trading_start_time:431 - Script will auto start in 0 minutes and 13 seconds
+2025-08-19 09:15:22.816 | INFO     | rf_app.utils:validate_trading_start_time:431 - Script will auto start in 0 minutes and 12 seconds
+2025-08-19 09:15:23.817 | INFO     | rf_app.utils:validate_trading_start_time:431 - Script will auto start in 0 minutes and 11 seconds
+2025-08-19 09:15:24.817 | INFO     | rf_app.utils:validate_trading_start_time:431 - Script will auto start in 0 minutes and 10 seconds
+2025-08-19 09:15:25.818 | INFO     | rf_app.utils:validate_trading_start_time:431 - Script will auto start in 0 minutes and 9 seconds
+2025-08-19 09:15:26.818 | INFO     | rf_app.utils:validate_trading_start_time:431 - Script will auto start in 0 minutes and 8 seconds
+2025-08-19 09:15:27.819 | INFO     | rf_app.utils:validate_trading_start_time:431 - Script will auto start in 0 minutes and 7 seconds
+2025-08-19 09:15:28.820 | INFO     | rf_app.utils:validate_trading_start_time:431 - Script will auto start in 0 minutes and 6 seconds
+2025-08-19 09:15:29.821 | INFO     | rf_app.utils:validate_trading_start_time:431 - Script will auto start in 0 minutes and 5 seconds
+2025-08-19 09:15:30.821 | INFO     | rf_app.utils:validate_trading_start_time:431 - Script will auto start in 0 minutes and 4 seconds
+2025-08-19 09:15:31.823 | INFO     | rf_app.utils:validate_trading_start_time:431 - Script will auto start in 0 minutes and 3 seconds
+2025-08-19 09:15:32.835 | INFO     | rf_app.utils:validate_trading_start_time:431 - Script will auto start in 0 minutes and 2 seconds
+2025-08-19 09:15:33.844 | INFO     | rf_app.utils:validate_trading_start_time:431 - Script will auto start in 0 minutes and 1 seconds
+2025-08-19 09:15:34.845 | INFO     | rf_app.utils:validate_trading_start_time:431 - Script will auto start in 0 minutes and 0 seconds
+2025-08-19 09:15:36.441 | INFO     | candledata:get_atm_strikes_and_past_data:216 - atm strikes are:
+2025-08-19 09:15:37.041 | INFO     | candledata:insert_instrument_bulk:43 - ✅ Inserted 1500 rows into empty table for NIFTY21AUG25P24900
+2025-08-19 09:15:37.470 | INFO     | candledata:insert_instrument_bulk:43 - ✅ Inserted 1500 rows into empty table for NIFTY21AUG25C24900
+2025-08-19 09:16:36.355 | ERROR    | __main__:run_task:419 - Loop Interrupted : Exiting

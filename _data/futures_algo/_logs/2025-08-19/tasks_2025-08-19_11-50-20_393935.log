@@ -1,0 +1,34 @@
+2025-08-19 11:50:22.294 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 11:50:22.665 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 11:50:22.670 | INFO     | __main__:run_strategy:96 - initial_order_status = False
+2025-08-19 11:50:22.670 | INFO     | __main__:run_strategy:106 - rf_check = False
+2025-08-19 11:50:22.671 | INFO     | __main__:run_strategy:111 - signal = 'PE SELL'
+2025-08-19 11:50:22.671 | INFO     | modules.buy_sell_instrument:sell_instrument:36 - Placing sell order for NIFTY21AUG25P24900 (flattrade)
+2025-08-19 11:50:22.683 | DEBUG    | rf_app.utils:update_orders_df:377 - Order Book After Update : 
+2025-08-19 11:50:22.684 | DEBUG    | modules.buy_sell_instrument:sell_instrument:44 - Sell order placed successfully.
+2025-08-19 11:50:22.689 | INFO     | __main__:run_strategy:178 - initial entry sell MARKET order placed for pe pe_symbol='NIFTY21AUG25P24900' | pe_token ='47217' at pe['close']=52.2 | quantity=75 | rf_check=True and idx_color='blue', ce_color='blue', pe_color='purple'
+2025-08-19 11:50:22.690 | INFO     | modules.buy_sell_instrument:buy_instrument:14 - Placing buy order for NIFTY21AUG25P24900 (flattrade)
+2025-08-19 11:50:22.693 | DEBUG    | rf_app.utils:update_orders_df:377 - Order Book After Update : 
+2025-08-19 11:50:22.693 | DEBUG    | modules.buy_sell_instrument:buy_instrument:26 - Buy order placed successfully.
+2025-08-19 11:50:22.702 | INFO     | __main__:run_strategy:237 - Entering main tracking loop until end time: 15:30:00
+2025-08-19 11:50:22.703 | INFO     | __main__:run_strategy:398 - Sleeping for 1 second before next tick...
+2025-08-19 11:50:34.235 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 11:50:34.690 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 11:50:34.694 | INFO     | __main__:run_strategy:96 - initial_order_status = True
+2025-08-19 11:50:34.695 | INFO     | __main__:run_strategy:237 - Entering main tracking loop until end time: 15:30:00
+2025-08-19 11:50:34.696 | INFO     | __main__:run_strategy:398 - Sleeping for 1 second before next tick...
+2025-08-19 11:50:46.133 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 11:50:46.551 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 11:50:46.555 | INFO     | __main__:run_strategy:96 - initial_order_status = True
+2025-08-19 11:50:46.556 | INFO     | __main__:run_strategy:237 - Entering main tracking loop until end time: 15:30:00
+2025-08-19 11:50:46.557 | INFO     | __main__:run_strategy:398 - Sleeping for 1 second before next tick...
+2025-08-19 11:50:57.996 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 11:50:58.422 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 11:50:58.426 | INFO     | __main__:run_strategy:96 - initial_order_status = True
+2025-08-19 11:50:58.427 | INFO     | __main__:run_strategy:237 - Entering main tracking loop until end time: 15:30:00
+2025-08-19 11:50:58.428 | INFO     | __main__:run_strategy:398 - Sleeping for 1 second before next tick...
+2025-08-19 11:51:10.563 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 11:51:10.568 | INFO     | __main__:run_strategy:96 - initial_order_status = True
+2025-08-19 11:51:10.569 | INFO     | __main__:run_strategy:237 - Entering main tracking loop until end time: 15:30:00
+2025-08-19 11:51:10.570 | INFO     | __main__:run_strategy:398 - Sleeping for 1 second before next tick...
+2025-08-19 11:51:15.125 | ERROR    | __main__:run_task:453 - Loop Interrupted : Exiting

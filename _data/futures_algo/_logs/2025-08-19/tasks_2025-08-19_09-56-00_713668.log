@@ -1,0 +1,8 @@
+2025-08-19 09:56:01.799 | INFO     | candledata:insert_instrument_bulk:50 - ✅ Inserted 1546 rows into the NIFTY_data table for NIFTY
+2025-08-19 09:56:02.763 | INFO     | candledata:insert_instrument_bulk:50 - ✅ Inserted 1541 rows into the NIFTY21AUG25P24900_data table for NIFTY21AUG25P24900
+2025-08-19 09:56:03.141 | INFO     | candledata:insert_instrument_bulk:50 - ✅ Inserted 1541 rows into the NIFTY21AUG25C24900_data table for NIFTY21AUG25C24900
+2025-08-19 09:57:04.429 | INFO     | candledata:insert_instrument_data:29 - ✅ Inserted new row for NIFTY21AUG25P24900 at 2025-08-19 09:56:00
+2025-08-19 09:57:04.529 | INFO     | candledata:insert_instrument_data:29 - ✅ Inserted new row for NIFTY21AUG25C24900 at 2025-08-19 09:56:00
+2025-08-19 09:58:05.519 | INFO     | candledata:insert_instrument_data:29 - ✅ Inserted new row for NIFTY21AUG25P24900 at 2025-08-19 09:57:00
+2025-08-19 09:58:05.601 | INFO     | candledata:insert_instrument_data:29 - ✅ Inserted new row for NIFTY21AUG25C24900 at 2025-08-19 09:57:00
+2025-08-19 09:58:23.354 | ERROR    | __main__:run_task:420 - Loop Interrupted : Exiting

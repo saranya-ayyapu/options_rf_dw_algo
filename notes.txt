@@ -1,0 +1,24 @@
+index  ce     pe
+--------------------------------
+blue   blue   purple -> pe sell
+--------------------------------
+purple purple blue -> ce sell
+
+when we place sell order for entry/reversal? only when both rf in range and has a matched color pattern
+
+if rf value is in between high-low of index/ce/pe(anyone)
+and color patterns of index, ce, pe is like one of mentioned patterns then we enter into trade
+exit trade when color changes in that particular side
+example: we entered trade by pe sell when color changes to pink to blue we exit
+and immediately we enter into trade in the opposite side, if rf in range, if not conitnue checking if we have pattern
+example: we exit from pe as color is blue, now if ce, index are in purple, then we enter trade in ce by sell
+this continues
+
+1. generate back test reports - done
+2. strategy
+
+generated index, ce, pe signals - done
+check if rf value is in between high, low in all three - done
+if in range then check the color patterns of index, ce, pe matched with the mentioned color patterns
+then place order sell
+and track, exit upon color change, opposite side enter if patterns matches with mentioned color patterns

@@ -1,0 +1,54 @@
+2025-08-19 13:17:07.556 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 13:17:08.061 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 13:17:08.067 | INFO     | __main__:run_strategy:96 - initial_order_status = True
+2025-08-19 13:17:08.069 | INFO     | __main__:run_strategy:208 - open_orders=[<Holdings: 1>]
+2025-08-19 13:17:08.071 | INFO     | __main__:run_strategy:212 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24900' | order.entry_price =43.95 | order.entry_time =datetime.datetime(2025, 8, 19, 13, 6, 12)
+2025-08-19 13:17:08.073 | INFO     | __main__:run_strategy:219 - candle_data['color']='purple'
+2025-08-19 13:17:08.073 | INFO     | __main__:run_strategy:221 - order.entry_color ='PURPLE'
+2025-08-19 13:17:08.073 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-19 13:17:08.074 | INFO     | __main__:run_strategy:405 - Sleeping for 1 second before next tick...
+2025-08-19 13:17:19.497 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 13:17:19.898 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 13:17:19.904 | INFO     | __main__:run_strategy:96 - initial_order_status = True
+2025-08-19 13:17:19.905 | INFO     | __main__:run_strategy:208 - open_orders=[<Holdings: 1>]
+2025-08-19 13:17:19.905 | INFO     | __main__:run_strategy:212 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24900' | order.entry_price =43.95 | order.entry_time =datetime.datetime(2025, 8, 19, 13, 6, 12)
+2025-08-19 13:17:19.907 | INFO     | __main__:run_strategy:219 - candle_data['color']='purple'
+2025-08-19 13:17:19.907 | INFO     | __main__:run_strategy:221 - order.entry_color ='PURPLE'
+2025-08-19 13:17:19.907 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-19 13:17:19.909 | INFO     | __main__:run_strategy:405 - Sleeping for 1 second before next tick...
+2025-08-19 13:17:31.261 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 13:17:31.655 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 13:17:31.660 | INFO     | __main__:run_strategy:96 - initial_order_status = True
+2025-08-19 13:17:31.661 | INFO     | __main__:run_strategy:208 - open_orders=[<Holdings: 1>]
+2025-08-19 13:17:31.661 | INFO     | __main__:run_strategy:212 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24900' | order.entry_price =43.95 | order.entry_time =datetime.datetime(2025, 8, 19, 13, 6, 12)
+2025-08-19 13:17:31.663 | INFO     | __main__:run_strategy:219 - candle_data['color']='purple'
+2025-08-19 13:17:31.663 | INFO     | __main__:run_strategy:221 - order.entry_color ='PURPLE'
+2025-08-19 13:17:31.663 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-19 13:17:31.664 | INFO     | __main__:run_strategy:405 - Sleeping for 1 second before next tick...
+2025-08-19 13:17:43.095 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 13:17:43.497 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 13:17:43.502 | INFO     | __main__:run_strategy:96 - initial_order_status = True
+2025-08-19 13:17:43.503 | INFO     | __main__:run_strategy:208 - open_orders=[<Holdings: 1>]
+2025-08-19 13:17:43.503 | INFO     | __main__:run_strategy:212 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24900' | order.entry_price =43.95 | order.entry_time =datetime.datetime(2025, 8, 19, 13, 6, 12)
+2025-08-19 13:17:43.504 | INFO     | __main__:run_strategy:219 - candle_data['color']='purple'
+2025-08-19 13:17:43.505 | INFO     | __main__:run_strategy:221 - order.entry_color ='PURPLE'
+2025-08-19 13:17:43.505 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-19 13:17:43.505 | INFO     | __main__:run_strategy:405 - Sleeping for 1 second before next tick...
+2025-08-19 13:17:54.949 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 13:17:55.405 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 13:17:55.413 | INFO     | __main__:run_strategy:96 - initial_order_status = True
+2025-08-19 13:17:55.414 | INFO     | __main__:run_strategy:208 - open_orders=[<Holdings: 1>]
+2025-08-19 13:17:55.415 | INFO     | __main__:run_strategy:212 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24900' | order.entry_price =43.95 | order.entry_time =datetime.datetime(2025, 8, 19, 13, 6, 12)
+2025-08-19 13:17:55.416 | INFO     | __main__:run_strategy:219 - candle_data['color']='purple'
+2025-08-19 13:17:55.417 | INFO     | __main__:run_strategy:221 - order.entry_color ='PURPLE'
+2025-08-19 13:17:55.417 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-19 13:17:55.418 | INFO     | __main__:run_strategy:405 - Sleeping for 1 second before next tick...
+2025-08-19 13:18:07.343 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 13:18:07.349 | INFO     | __main__:run_strategy:96 - initial_order_status = True
+2025-08-19 13:18:07.350 | INFO     | __main__:run_strategy:208 - open_orders=[<Holdings: 1>]
+2025-08-19 13:18:07.350 | INFO     | __main__:run_strategy:212 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24900' | order.entry_price =43.95 | order.entry_time =datetime.datetime(2025, 8, 19, 13, 6, 12)
+2025-08-19 13:18:07.352 | INFO     | __main__:run_strategy:219 - candle_data['color']='purple'
+2025-08-19 13:18:07.353 | INFO     | __main__:run_strategy:221 - order.entry_color ='PURPLE'
+2025-08-19 13:18:07.353 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-19 13:18:07.354 | INFO     | __main__:run_strategy:405 - Sleeping for 1 second before next tick...
+2025-08-19 13:18:11.853 | ERROR    | __main__:run_task:460 - Loop Interrupted : Exiting

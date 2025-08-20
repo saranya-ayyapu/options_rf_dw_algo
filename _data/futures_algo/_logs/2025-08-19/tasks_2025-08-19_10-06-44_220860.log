@@ -1,0 +1,4 @@
+2025-08-19 10:06:44.558 | INFO     | candledata:insert_instrument_bulk:60 - ✅ Inserted 1 new rows for NIFTY
+2025-08-19 10:06:45.192 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY21AUG25P24900
+2025-08-19 10:06:45.483 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY21AUG25C24900
+2025-08-19 10:07:01.706 | ERROR    | __main__:run_task:422 - Loop Interrupted : Exiting

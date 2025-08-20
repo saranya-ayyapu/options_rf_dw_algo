@@ -1,0 +1,24 @@
+2025-08-19 10:55:50.277 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 10:55:51.358 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY21AUG25P24900
+2025-08-19 10:55:51.830 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY21AUG25C24900
+2025-08-19 10:55:52.386 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 10:55:53.098 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 10:55:53.102 | INFO     | __main__:run_strategy:95 - initial_order_status = False
+2025-08-19 10:55:53.103 | INFO     | __main__:run_strategy:105 - rf_check = True
+2025-08-19 10:55:53.103 | INFO     | __main__:run_strategy:109 - signal = None
+2025-08-19 10:55:53.105 | INFO     | __main__:run_strategy:234 - Entering main tracking loop until end time: 15:30:00
+2025-08-19 10:55:53.106 | INFO     | __main__:run_strategy:392 - Sleeping for 1 second before next tick...
+2025-08-19 10:56:05.124 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 10:56:05.129 | INFO     | __main__:run_strategy:95 - initial_order_status = False
+2025-08-19 10:56:05.130 | INFO     | __main__:run_strategy:105 - rf_check = True
+2025-08-19 10:56:05.130 | INFO     | __main__:run_strategy:109 - signal = None
+2025-08-19 10:56:05.131 | INFO     | __main__:run_strategy:234 - Entering main tracking loop until end time: 15:30:00
+2025-08-19 10:56:05.132 | INFO     | __main__:run_strategy:392 - Sleeping for 1 second before next tick...
+2025-08-19 10:56:16.545 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 10:56:16.996 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 10:56:17.003 | INFO     | __main__:run_strategy:95 - initial_order_status = False
+2025-08-19 10:56:17.003 | INFO     | __main__:run_strategy:105 - rf_check = True
+2025-08-19 10:56:17.003 | INFO     | __main__:run_strategy:109 - signal = None
+2025-08-19 10:56:17.005 | INFO     | __main__:run_strategy:234 - Entering main tracking loop until end time: 15:30:00
+2025-08-19 10:56:17.007 | INFO     | __main__:run_strategy:392 - Sleeping for 1 second before next tick...
+2025-08-19 10:56:24.063 | ERROR    | __main__:run_task:447 - Loop Interrupted : Exiting

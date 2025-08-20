@@ -1,0 +1,951 @@
+2025-08-20 12:36:11.249 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:36:11.956 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY21AUG25P24950
+2025-08-20 12:36:12.496 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY21AUG25C24950
+2025-08-20 12:36:12.985 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:36:13.449 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:36:13.451 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:36:13.526 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:36:13.527 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:36:13.529 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:36:13.529 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:36:13.530 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:36:13.587 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:36:13.588 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:36:13.588 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:36:13.589 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:36:17.107 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:36:17.613 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:36:17.614 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:36:17.620 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:36:17.620 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:36:17.622 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:36:17.622 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:36:17.623 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:36:17.623 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:36:17.625 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:36:17.626 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:36:17.626 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:36:21.052 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:36:21.654 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:36:21.656 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:36:21.660 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:36:21.660 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:36:21.662 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:36:21.662 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:36:21.663 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:36:21.663 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:36:21.664 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:36:21.665 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:36:21.665 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:36:25.106 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:36:25.610 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:36:25.611 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:36:25.617 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:36:25.617 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:36:25.620 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:36:25.620 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:36:25.621 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:36:25.621 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:36:25.623 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:36:25.623 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:36:25.624 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:36:29.286 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:36:29.756 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:36:29.757 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:36:29.764 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:36:29.765 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:36:29.768 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:36:29.768 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:36:29.772 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:36:29.773 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:36:29.777 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:36:29.778 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:36:29.778 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:36:33.270 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:36:33.766 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:36:33.768 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:36:33.775 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:36:33.775 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:36:33.778 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:36:33.779 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:36:33.780 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:36:33.781 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:36:33.783 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:36:33.783 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:36:33.784 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:36:37.277 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:36:37.757 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:36:37.758 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:36:37.763 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:36:37.763 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:36:37.765 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:36:37.766 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:36:37.767 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:36:37.767 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:36:37.769 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:36:37.769 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:36:37.769 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:36:41.223 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:36:41.669 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:36:41.670 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:36:41.674 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:36:41.674 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:36:41.676 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:36:41.676 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:36:41.677 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:36:41.677 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:36:41.679 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:36:41.679 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:36:41.679 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:36:45.708 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:36:47.225 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:36:47.226 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:36:47.229 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:36:47.230 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:36:47.231 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:36:47.232 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:36:47.233 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:36:47.233 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:36:47.234 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:36:47.235 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:36:47.235 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:36:51.477 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:36:52.142 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:36:52.144 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:36:52.151 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:36:52.151 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:36:52.153 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:36:52.154 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:36:52.155 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:36:52.155 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:36:52.157 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:36:52.157 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:36:52.157 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:36:55.684 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:36:56.210 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:36:56.212 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:36:56.216 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:36:56.216 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:36:56.218 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:36:56.219 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:36:56.220 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:36:56.220 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:36:56.222 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:36:56.222 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:36:56.222 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:36:59.807 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:37:00.331 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:37:00.332 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:37:00.339 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:37:00.340 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:37:00.344 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:37:00.344 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:37:00.346 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:37:00.347 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:37:00.349 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:37:00.349 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:37:00.350 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:37:04.383 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:37:04.384 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:37:04.389 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:37:04.389 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:37:04.391 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:37:04.391 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:37:04.392 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:37:04.393 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:37:04.394 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:37:04.394 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:37:04.395 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:37:07.959 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:37:08.414 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:37:08.416 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:37:08.421 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:37:08.422 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:37:08.424 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:37:08.424 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:37:08.426 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:37:08.426 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:37:08.428 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:37:08.428 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:37:08.428 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:37:11.877 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:37:12.454 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:37:12.455 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:37:12.460 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:37:12.461 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:37:12.463 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:37:12.463 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:37:12.464 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:37:12.465 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:37:12.467 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:37:12.467 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:37:12.467 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:37:16.037 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:37:16.653 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:37:16.654 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:37:16.658 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:37:16.658 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:37:16.660 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:37:16.660 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:37:16.662 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:37:16.662 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:37:16.663 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:37:16.664 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:37:16.664 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:37:20.193 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:37:20.641 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:37:20.642 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:37:20.646 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:37:20.646 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:37:20.647 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:37:20.648 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:37:20.649 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:37:20.649 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:37:20.650 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:37:20.651 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:37:20.651 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:37:24.148 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:37:24.662 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:37:24.664 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:37:24.667 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:37:24.668 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:37:24.669 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:37:24.670 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:37:24.671 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:37:24.671 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:37:24.673 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:37:24.673 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:37:24.673 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:37:28.174 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:37:28.743 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:37:28.744 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:37:28.749 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:37:28.750 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:37:28.752 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:37:28.752 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:37:28.754 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:37:28.754 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:37:28.756 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:37:28.756 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:37:28.757 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:37:32.292 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:37:32.742 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:37:32.743 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:37:32.748 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:37:32.748 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:37:32.750 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:37:32.751 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:37:32.752 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:37:32.752 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:37:32.754 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:37:32.754 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:37:32.754 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:37:36.632 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:37:37.396 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:37:37.398 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:37:37.401 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:37:37.402 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:37:37.403 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:37:37.404 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:37:37.405 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:37:37.405 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:37:37.406 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:37:37.406 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:37:37.407 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:37:41.101 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:37:41.694 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:37:41.695 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:37:41.700 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:37:41.700 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:37:41.702 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:37:41.703 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:37:41.704 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:37:41.705 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:37:41.706 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:37:41.707 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:37:41.707 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:37:45.281 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:37:45.728 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:37:45.729 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:37:45.733 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:37:45.734 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:37:45.736 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:37:45.736 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:37:45.737 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:37:45.737 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:37:45.739 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:37:45.739 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:37:45.739 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:37:49.213 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:37:49.679 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:37:49.681 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:37:49.688 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:37:49.689 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:37:49.691 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:37:49.692 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:37:49.693 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:37:49.694 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:37:49.695 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:37:49.696 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:37:49.696 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:37:53.486 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:37:53.949 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:37:53.951 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:37:53.956 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:37:53.956 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:37:53.958 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:37:53.958 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:37:53.960 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:37:53.960 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:37:53.962 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:37:53.962 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:37:53.962 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:37:57.454 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:37:57.864 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:37:57.865 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:37:57.869 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:37:57.869 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:37:57.873 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:37:57.873 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:37:57.874 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:37:57.874 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:37:57.876 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:37:57.876 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:37:57.876 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:38:01.968 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:38:01.969 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:38:01.972 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:38:01.973 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:38:01.975 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:38:01.975 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:38:01.976 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:38:01.976 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:38:01.977 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:38:01.978 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:38:01.978 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:38:05.466 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:38:05.909 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:38:05.910 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:38:05.915 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:38:05.916 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:38:05.918 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:38:05.918 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:38:05.919 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:38:05.920 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:38:05.922 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:38:05.922 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:38:05.923 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:38:09.693 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:38:10.162 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:38:10.163 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:38:10.167 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:38:10.167 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:38:10.169 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:38:10.169 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:38:10.171 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:38:10.171 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:38:10.173 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:38:10.173 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:38:10.173 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:38:14.187 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:38:15.214 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:38:15.215 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:38:15.220 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:38:15.220 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:38:15.222 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:38:15.223 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:38:15.223 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:38:15.224 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:38:15.225 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:38:15.225 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:38:15.225 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:38:19.821 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:38:20.769 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:38:20.770 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:38:20.774 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:38:20.775 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:38:20.776 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:38:20.777 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:38:20.778 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:38:20.778 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:38:20.779 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:38:20.780 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:38:20.780 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:38:25.285 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:38:26.071 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:38:26.072 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:38:26.076 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:38:26.077 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:38:26.078 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:38:26.079 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:38:26.080 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:38:26.080 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:38:26.082 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:38:26.082 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:38:26.082 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:38:30.189 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:38:30.965 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:38:30.967 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:38:30.971 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:38:30.971 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:38:30.973 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:38:30.974 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:38:30.975 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:38:30.975 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:38:30.976 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:38:30.977 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:38:30.977 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:38:35.797 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:38:37.126 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:38:37.127 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:38:37.132 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:38:37.132 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:38:37.135 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:38:37.135 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:38:37.136 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:38:37.137 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:38:37.138 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:38:37.138 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:38:37.139 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:38:40.573 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:38:41.061 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:38:41.062 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:38:41.066 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:38:41.066 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:38:41.067 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:38:41.067 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:38:41.068 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:38:41.069 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:38:41.070 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:38:41.070 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:38:41.071 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:38:44.539 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:38:44.939 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:38:44.941 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:38:44.944 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:38:44.945 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:38:44.947 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:38:44.947 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:38:44.948 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:38:44.948 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:38:44.952 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:38:44.953 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:38:44.953 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:38:48.436 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:38:48.880 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:38:48.882 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:38:48.886 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:38:48.887 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:38:48.889 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:38:48.889 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:38:48.890 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:38:48.891 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:38:48.892 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:38:48.892 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:38:48.893 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:38:52.508 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:38:53.113 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:38:53.114 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:38:53.118 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:38:53.118 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:38:53.120 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:38:53.120 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:38:53.121 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:38:53.122 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:38:53.123 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:38:53.123 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:38:53.124 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:38:56.626 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:38:57.134 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:38:57.136 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:38:57.139 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:38:57.140 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:38:57.142 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:38:57.142 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:38:57.143 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:38:57.143 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:38:57.145 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:38:57.145 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:38:57.145 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:39:01.096 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:39:01.098 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:39:01.102 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:39:01.102 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:39:01.104 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:39:01.104 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:39:01.105 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:39:01.105 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:39:01.107 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:39:01.107 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:39:01.107 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:39:04.781 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:39:05.352 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:39:05.354 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:39:05.357 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:39:05.357 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:39:05.359 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:39:05.359 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:39:05.360 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:39:05.360 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:39:05.362 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:39:05.362 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:39:05.362 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:39:09.134 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:39:09.689 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:39:09.690 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:39:09.694 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:39:09.694 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:39:09.696 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:39:09.696 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:39:09.697 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:39:09.697 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:39:09.698 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:39:09.698 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:39:09.698 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:39:13.247 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:39:13.682 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:39:13.684 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:39:13.688 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:39:13.689 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:39:13.691 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:39:13.691 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:39:13.692 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:39:13.692 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:39:13.693 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:39:13.693 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:39:13.693 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:39:17.181 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:39:17.672 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:39:17.674 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:39:17.678 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:39:17.678 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:39:17.680 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:39:17.680 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:39:17.681 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:39:17.682 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:39:17.683 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:39:17.683 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:39:17.683 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:39:21.130 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:39:21.661 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:39:21.662 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:39:21.665 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:39:21.666 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:39:21.667 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:39:21.667 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:39:21.668 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:39:21.668 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:39:21.669 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:39:21.670 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:39:21.670 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:39:25.176 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:39:25.844 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:39:25.845 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:39:25.849 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:39:25.850 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:39:25.852 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:39:25.852 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:39:25.853 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:39:25.853 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:39:25.854 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:39:25.855 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:39:25.855 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:39:30.133 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:39:31.954 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:39:31.955 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:39:31.959 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:39:31.959 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:39:31.961 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:39:31.961 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:39:31.962 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:39:31.962 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:39:31.963 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:39:31.964 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:39:31.964 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:39:35.495 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:39:35.904 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:39:35.905 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:39:35.910 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:39:35.910 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:39:35.912 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:39:35.913 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:39:35.914 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:39:35.915 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:39:35.917 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:39:35.917 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:39:35.918 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:39:39.537 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:39:40.134 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:39:40.135 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:39:40.139 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:39:40.140 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:39:40.142 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:39:40.142 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:39:40.143 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:39:40.144 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:39:40.146 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:39:40.146 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:39:40.146 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:39:43.595 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:39:44.049 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:39:44.050 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:39:44.054 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:39:44.054 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:39:44.056 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:39:44.056 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:39:44.057 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:39:44.057 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:39:44.058 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:39:44.058 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:39:44.059 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:39:47.588 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:39:48.064 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:39:48.065 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:39:48.070 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:39:48.071 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:39:48.073 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:39:48.073 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:39:48.074 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:39:48.074 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:39:48.076 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:39:48.076 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:39:48.076 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:39:51.670 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:39:52.218 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:39:52.220 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:39:52.224 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:39:52.224 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:39:52.226 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:39:52.226 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:39:52.227 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:39:52.227 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:39:52.228 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:39:52.228 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:39:52.229 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:39:55.643 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:39:56.045 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:39:56.046 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:39:56.050 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:39:56.050 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:39:56.052 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:39:56.052 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:39:56.053 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:39:56.053 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:39:56.054 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:39:56.054 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:39:56.054 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:39:59.681 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:40:00.258 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:40:00.260 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:40:00.266 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:40:00.266 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:40:00.268 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:40:00.269 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:40:00.270 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:40:00.270 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:40:00.273 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:40:00.273 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:40:00.273 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:40:04.422 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:40:04.423 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:40:04.427 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:40:04.427 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:40:04.429 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:40:04.430 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:40:04.431 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:40:04.431 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:40:04.433 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:40:04.433 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:40:04.433 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:40:07.968 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:40:08.400 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:40:08.401 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:40:08.405 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:40:08.405 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:40:08.407 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:40:08.407 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:40:08.408 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:40:08.409 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:40:08.410 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:40:08.411 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:40:08.411 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:40:11.852 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:40:12.286 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:40:12.287 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:40:12.291 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:40:12.292 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:40:12.293 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:40:12.294 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:40:12.295 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:40:12.295 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:40:12.296 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:40:12.296 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:40:12.297 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:40:15.889 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:40:16.339 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:40:16.340 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:40:16.344 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:40:16.344 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:40:16.346 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:40:16.347 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:40:16.348 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:40:16.348 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:40:16.350 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:40:16.350 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:40:16.350 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:40:19.847 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:40:20.325 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:40:20.326 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:40:20.330 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:40:20.331 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:40:20.332 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:40:20.333 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:40:20.334 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:40:20.334 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:40:20.336 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:40:20.336 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:40:20.336 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:40:23.875 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:40:24.322 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:40:24.323 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:40:24.327 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:40:24.327 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:40:24.329 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:40:24.330 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:40:24.331 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:40:24.331 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:40:24.332 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:40:24.333 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:40:24.333 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:40:27.883 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:40:28.369 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:40:28.371 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:40:28.375 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:40:28.376 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:40:28.377 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:40:28.378 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:40:28.378 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:40:28.379 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:40:28.380 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:40:28.381 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:40:28.381 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:40:31.935 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:40:32.868 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:40:32.869 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:40:32.873 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:40:32.874 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:40:32.875 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:40:32.875 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:40:32.876 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:40:32.876 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:40:32.877 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:40:32.878 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:40:32.878 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:40:36.288 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:40:36.776 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:40:36.778 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:40:36.781 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:40:36.782 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:40:36.783 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:40:36.784 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:40:36.785 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:40:36.785 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:40:36.786 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:40:36.786 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:40:36.787 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:40:40.211 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:40:40.660 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:40:40.662 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:40:40.665 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:40:40.666 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:40:40.667 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:40:40.667 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:40:40.668 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:40:40.669 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:40:40.670 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:40:40.670 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:40:40.670 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:40:44.244 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:40:44.730 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:40:44.732 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:40:44.736 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:40:44.736 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:40:44.738 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:40:44.739 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:40:44.740 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:40:44.740 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:40:44.741 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:40:44.741 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:40:44.742 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:40:48.203 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:40:48.710 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:40:48.711 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:40:48.715 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:40:48.716 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:40:48.717 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:40:48.717 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:40:48.719 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:40:48.719 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:40:48.721 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:40:48.721 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:40:48.721 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:40:52.202 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:40:52.674 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:40:52.675 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:40:52.680 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:40:52.680 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:40:52.682 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:40:52.682 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:40:52.683 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:40:52.683 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:40:52.684 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:40:52.684 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:40:52.685 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:40:56.138 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:40:56.578 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:40:56.579 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:40:56.586 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:40:56.586 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:40:56.588 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:40:56.589 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:40:56.590 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:40:56.590 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:40:56.591 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:40:56.592 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:40:56.592 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:41:00.114 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:41:00.604 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:41:00.608 | INFO     | __main__:run_strategy:90 - Timestamps not aligned: idx=2025-08-20 12:40:00, ce=2025-08-20 12:40:00, pe=2025-08-20 12:39:00
+2025-08-20 12:41:03.028 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:41:03.573 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:41:03.575 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:41:03.579 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:41:03.580 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:41:03.582 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:41:03.582 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:41:03.584 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:41:03.584 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:41:03.586 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:41:03.586 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:41:03.586 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:41:07.172 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:41:07.607 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:41:07.608 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:41:07.614 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:41:07.614 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:41:07.615 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:41:07.616 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:41:07.616 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:41:07.617 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:41:07.618 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:41:07.618 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:41:07.618 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:41:11.065 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:41:11.584 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:41:11.585 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:41:11.589 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:41:11.589 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:41:11.591 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:41:11.592 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:41:11.593 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:41:11.593 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:41:11.595 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:41:11.596 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:41:11.596 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:41:15.375 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:41:16.044 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:41:16.047 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:41:16.055 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:41:16.057 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:41:16.065 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:41:16.066 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:41:16.069 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:41:16.070 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:41:16.072 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:41:16.073 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:41:16.075 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:41:19.688 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:41:20.349 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:41:20.351 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:41:20.355 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:41:20.355 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:41:20.357 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:41:20.357 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:41:20.358 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:41:20.358 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:41:20.360 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:41:20.360 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:41:20.361 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:41:28.412 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:41:29.036 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:41:29.038 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:41:29.042 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:41:29.043 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:41:29.044 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:41:29.045 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:41:29.046 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:41:29.046 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:41:29.048 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:41:29.048 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:41:29.048 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:41:32.960 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:41:33.876 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:41:33.877 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:41:33.881 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:41:33.881 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:41:33.883 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:41:33.883 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:41:33.884 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:41:33.885 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:41:33.886 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:41:33.886 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:41:33.886 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:41:37.635 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:41:38.180 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:41:38.181 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:41:38.185 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:41:38.185 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:41:38.187 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:41:38.187 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:41:38.188 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:41:38.188 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:41:38.190 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:41:38.190 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:41:38.191 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:41:41.954 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:41:42.890 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:41:42.891 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:41:42.897 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:41:42.897 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:41:42.899 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:41:42.899 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:41:42.900 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:41:42.900 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:41:42.902 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:41:42.902 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:41:42.902 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:41:46.845 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:41:47.804 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:41:47.805 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:41:47.809 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:41:47.809 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:41:47.811 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:41:47.812 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:41:47.813 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:41:47.813 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:41:47.814 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:41:47.815 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:41:47.815 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:41:52.011 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:41:55.222 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 12:41:55.224 | INFO     | __main__:run_strategy:63 - Entering main loop
+2025-08-20 12:41:55.228 | INFO     | __main__:run_strategy:98 - initial_order_status = True
+2025-08-20 12:41:55.229 | INFO     | __main__:run_strategy:206 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 12:41:55.231 | INFO     | __main__:run_strategy:237 - Re-entry already active for NIFTY21AUG25P24950, skipping.
+2025-08-20 12:41:55.232 | INFO     | __main__:run_strategy:384 - tracking open orders....
+2025-08-20 12:41:55.233 | INFO     | __main__:run_strategy:394 - open_orders=[<Holdings: 57>]
+2025-08-20 12:41:55.233 | INFO     | __main__:run_strategy:397 - tracking open order order.tradingsymbol ='NIFTY21AUG25P24950' | order.entry_price =34.2 | order.entry_time =datetime.datetime(2025, 8, 20, 12, 6, 22)
+2025-08-20 12:41:55.235 | INFO     | __main__:run_strategy:404 - candle_data['color']='purple'
+2025-08-20 12:41:55.236 | INFO     | __main__:run_strategy:406 - order.entry_color ='purple'
+2025-08-20 12:41:55.236 | INFO     | __main__:run_strategy:431 - Sleeping for 1 second before next tick...
+2025-08-20 12:41:58.920 | ERROR    | __main__:run_task:487 - Loop Interrupted : Exiting

@@ -1,0 +1,57 @@
+2025-08-19 09:33:44.430 | INFO     | candledata:insert_instrument_bulk:50 - ✅ Inserted 1523 rows into empty table for NIFTY
+2025-08-19 09:33:44.720 | INFO     | candledata:get_atm_strikes_and_past_data:223 - atm strikes are:
+2025-08-19 09:33:45.162 | INFO     | candledata:insert_instrument_bulk:50 - ✅ Inserted 1518 rows into empty table for NIFTY21AUG25P24900
+2025-08-19 09:33:45.699 | INFO     | candledata:insert_instrument_bulk:50 - ✅ Inserted 1518 rows into empty table for NIFTY21AUG25C24900
+2025-08-19 09:33:45.825 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25P24900 at 2025-08-19 09:32:00
+2025-08-19 09:33:45.826 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25P24900 at 2025-08-19 09:32:00
+2025-08-19 09:33:45.965 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25C24900 at 2025-08-19 09:32:00
+2025-08-19 09:33:45.968 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25C24900 at 2025-08-19 09:32:00
+2025-08-19 09:33:56.066 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25P24900 at 2025-08-19 09:32:00
+2025-08-19 09:33:56.068 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25P24900 at 2025-08-19 09:32:00
+2025-08-19 09:33:56.159 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25C24900 at 2025-08-19 09:32:00
+2025-08-19 09:33:56.161 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25C24900 at 2025-08-19 09:32:00
+2025-08-19 09:34:06.278 | INFO     | candledata:insert_instrument_data:29 - ✅ Inserted new row for NIFTY21AUG25P24900 at 2025-08-19 09:33:00
+2025-08-19 09:34:06.279 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25P24900 at 2025-08-19 09:33:00
+2025-08-19 09:34:06.362 | INFO     | candledata:insert_instrument_data:29 - ✅ Inserted new row for NIFTY21AUG25C24900 at 2025-08-19 09:33:00
+2025-08-19 09:34:06.365 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25C24900 at 2025-08-19 09:33:00
+2025-08-19 09:34:16.444 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25P24900 at 2025-08-19 09:33:00
+2025-08-19 09:34:16.445 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25P24900 at 2025-08-19 09:33:00
+2025-08-19 09:34:16.536 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25C24900 at 2025-08-19 09:33:00
+2025-08-19 09:34:16.538 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25C24900 at 2025-08-19 09:33:00
+2025-08-19 09:34:26.628 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25P24900 at 2025-08-19 09:33:00
+2025-08-19 09:34:26.629 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25P24900 at 2025-08-19 09:33:00
+2025-08-19 09:34:26.727 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25C24900 at 2025-08-19 09:33:00
+2025-08-19 09:34:26.728 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25C24900 at 2025-08-19 09:33:00
+2025-08-19 09:34:36.806 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25P24900 at 2025-08-19 09:33:00
+2025-08-19 09:34:36.807 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25P24900 at 2025-08-19 09:33:00
+2025-08-19 09:34:36.885 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25C24900 at 2025-08-19 09:33:00
+2025-08-19 09:34:36.886 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25C24900 at 2025-08-19 09:33:00
+2025-08-19 09:34:46.980 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25P24900 at 2025-08-19 09:33:00
+2025-08-19 09:34:46.981 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25P24900 at 2025-08-19 09:33:00
+2025-08-19 09:34:47.075 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25C24900 at 2025-08-19 09:33:00
+2025-08-19 09:34:47.076 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25C24900 at 2025-08-19 09:33:00
+2025-08-19 09:34:57.172 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25P24900 at 2025-08-19 09:33:00
+2025-08-19 09:34:57.175 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25P24900 at 2025-08-19 09:33:00
+2025-08-19 09:34:57.282 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25C24900 at 2025-08-19 09:33:00
+2025-08-19 09:34:57.283 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25C24900 at 2025-08-19 09:33:00
+2025-08-19 09:35:07.383 | INFO     | candledata:insert_instrument_data:29 - ✅ Inserted new row for NIFTY21AUG25P24900 at 2025-08-19 09:34:00
+2025-08-19 09:35:07.384 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25P24900 at 2025-08-19 09:34:00
+2025-08-19 09:35:07.487 | INFO     | candledata:insert_instrument_data:29 - ✅ Inserted new row for NIFTY21AUG25C24900 at 2025-08-19 09:34:00
+2025-08-19 09:35:07.488 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25C24900 at 2025-08-19 09:34:00
+2025-08-19 09:35:17.751 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25P24900 at 2025-08-19 09:34:00
+2025-08-19 09:35:17.753 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25P24900 at 2025-08-19 09:34:00
+2025-08-19 09:35:17.861 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25C24900 at 2025-08-19 09:34:00
+2025-08-19 09:35:17.864 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25C24900 at 2025-08-19 09:34:00
+2025-08-19 09:35:27.969 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25P24900 at 2025-08-19 09:34:00
+2025-08-19 09:35:27.970 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25P24900 at 2025-08-19 09:34:00
+2025-08-19 09:35:28.059 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25C24900 at 2025-08-19 09:34:00
+2025-08-19 09:35:28.060 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25C24900 at 2025-08-19 09:34:00
+2025-08-19 09:35:38.136 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25P24900 at 2025-08-19 09:34:00
+2025-08-19 09:35:38.137 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25P24900 at 2025-08-19 09:34:00
+2025-08-19 09:35:38.221 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25C24900 at 2025-08-19 09:34:00
+2025-08-19 09:35:38.222 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25C24900 at 2025-08-19 09:34:00
+2025-08-19 09:35:48.313 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25P24900 at 2025-08-19 09:34:00
+2025-08-19 09:35:48.314 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25P24900 at 2025-08-19 09:34:00
+2025-08-19 09:35:48.399 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25C24900 at 2025-08-19 09:34:00
+2025-08-19 09:35:48.401 | INFO     | candledata:insert_instrument_data:25 - ⚠ Duplicate skipped for NIFTY21AUG25C24900 at 2025-08-19 09:34:00
+2025-08-19 09:35:50.803 | ERROR    | __main__:run_task:420 - Loop Interrupted : Exiting

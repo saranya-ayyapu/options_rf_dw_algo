@@ -1,0 +1,19 @@
+2025-08-19 16:22:47.223 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 16:22:47.962 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY21AUG25P24900
+2025-08-19 16:22:48.308 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY21AUG25C24900
+2025-08-19 16:22:48.737 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 16:22:49.191 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 16:22:49.199 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-19 16:22:49.200 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-19 16:22:49.202 | INFO     | modules.square_off_short:exit_from_all_trades:78 - Exiting all trades
+2025-08-19 16:22:59.697 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 16:23:00.090 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 16:23:00.094 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-19 16:23:00.095 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-19 16:23:00.095 | INFO     | modules.square_off_short:exit_from_all_trades:78 - Exiting all trades
+2025-08-19 16:23:10.578 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 16:23:11.010 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-19 16:23:11.014 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-19 16:23:11.015 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-19 16:23:11.015 | INFO     | modules.square_off_short:exit_from_all_trades:78 - Exiting all trades
+2025-08-19 16:23:15.017 | ERROR    | __main__:run_task:461 - Loop Interrupted : Exiting

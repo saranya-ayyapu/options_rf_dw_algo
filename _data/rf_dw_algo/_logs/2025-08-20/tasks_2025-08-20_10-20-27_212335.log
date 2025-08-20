@@ -1,0 +1,10 @@
+2025-08-20 10:20:32.207 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:20:33.468 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:20:33.474 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:20:33.476 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:20:33.476 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:20:33.477 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:20:33.477 | INFO     | __main__:run_strategy:281 - signal ='PE SELL'
+2025-08-20 10:20:33.532 | INFO     | modules.buy_sell_instrument:sell_instrument:36 - Placing sell order for NIFTY21AUG25P24950 (flattrade)
+2025-08-20 10:20:34.753 | DEBUG    | rf_app.utils:update_orders_df:377 - Order Book After Update : 
+2025-08-20 10:20:34.754 | DEBUG    | modules.buy_sell_instrument:sell_instrument:44 - Sell order placed successfully.

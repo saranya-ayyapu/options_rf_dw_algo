@@ -1,0 +1,521 @@
+2025-08-20 10:05:38.753 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:05:39.456 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY21AUG25P24950
+2025-08-20 10:05:39.779 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY21AUG25C24950
+2025-08-20 10:05:40.234 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:05:40.965 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:05:40.971 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:05:40.974 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:05:40.974 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:05:40.975 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:05:40.975 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:05:51.502 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:05:51.996 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:05:52.002 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:05:52.003 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:05:52.003 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:05:52.005 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:05:52.005 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:06:03.507 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:06:03.513 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:06:03.515 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:06:03.515 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:06:03.518 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:06:03.518 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:06:14.377 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:06:15.246 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:06:15.252 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:06:15.253 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:06:15.254 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:06:15.255 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:06:15.255 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:06:25.719 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:06:26.197 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:06:26.202 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:06:26.203 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:06:26.203 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:06:26.204 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:06:26.204 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:06:36.912 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:06:37.347 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:06:37.351 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:06:37.352 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:06:37.353 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:06:37.354 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:06:37.354 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:06:47.848 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:06:48.279 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:06:48.285 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:06:48.286 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:06:48.287 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:06:48.288 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:06:48.288 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:06:58.714 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:06:59.142 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:06:59.148 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:06:59.149 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:06:59.149 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:06:59.151 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:06:59.151 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:07:10.103 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:07:10.109 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:07:10.110 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:07:10.110 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:07:10.111 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:07:10.111 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:07:20.575 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:07:20.974 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:07:20.981 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:07:20.982 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:07:20.982 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:07:20.983 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:07:20.984 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:07:31.491 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:07:31.968 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:07:31.973 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:07:31.974 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:07:31.974 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:07:31.975 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:07:31.975 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:07:42.448 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:07:42.966 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:07:42.972 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:07:42.974 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:07:42.974 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:07:42.976 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:07:42.976 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:07:53.424 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:07:53.923 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:07:53.928 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:07:53.929 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:07:53.930 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:07:53.931 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:07:53.931 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:08:04.949 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:08:04.954 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:08:04.955 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:08:04.955 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:08:04.957 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:08:04.957 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:08:15.461 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:08:15.957 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:08:15.963 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:08:15.964 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:08:15.964 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:08:15.965 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:08:15.966 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:08:26.440 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:08:26.899 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:08:26.905 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:08:26.907 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:08:26.907 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:08:26.908 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:08:26.909 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:08:37.344 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:08:37.755 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:08:37.760 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:08:37.763 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:08:37.763 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:08:37.765 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:08:37.765 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:08:48.188 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:08:48.635 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:08:48.640 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:08:48.641 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:08:48.642 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:08:48.643 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:08:48.643 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:08:59.121 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:08:59.554 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:08:59.558 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:08:59.559 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:08:59.559 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:08:59.560 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:08:59.561 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:09:10.385 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:09:10.391 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:09:10.392 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:09:10.392 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:09:10.394 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:09:10.394 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:09:20.921 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:09:21.356 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:09:21.361 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:09:21.362 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:09:21.362 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:09:21.363 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:09:21.364 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:09:31.826 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:09:32.297 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:09:32.306 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:09:32.307 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:09:32.308 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:09:32.309 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:09:32.309 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:09:42.713 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:09:43.165 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:09:43.172 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:09:43.173 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:09:43.173 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:09:43.174 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:09:43.174 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:09:53.599 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:09:54.052 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:09:54.059 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:09:54.060 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:09:54.061 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:09:54.062 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:09:54.062 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:10:05.288 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:10:05.293 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:10:05.294 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:10:05.294 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:10:05.295 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:10:05.295 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:10:15.731 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:10:16.138 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:10:16.145 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:10:16.146 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:10:16.146 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:10:16.148 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:10:16.148 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:10:26.621 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:10:27.114 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:10:27.122 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:10:27.123 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:10:27.124 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:10:27.125 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:10:27.125 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:10:37.567 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:10:37.989 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:10:37.998 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:10:37.999 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:10:37.999 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:10:38.001 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:10:38.001 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:10:48.450 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:10:48.925 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:10:48.934 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:10:48.936 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:10:48.936 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:10:48.937 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:10:48.938 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:10:59.382 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:10:59.807 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:10:59.812 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:10:59.813 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:10:59.813 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:10:59.814 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:10:59.815 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:11:10.755 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:11:10.760 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:11:10.761 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:11:10.761 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:11:10.762 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:11:10.762 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:11:21.219 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:11:22.089 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:11:22.099 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:11:22.101 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:11:22.101 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:11:22.102 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:11:22.103 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:11:32.758 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:11:33.260 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:11:33.265 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:11:33.266 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:11:33.266 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:11:33.269 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:11:33.269 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:11:43.695 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:11:44.106 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:11:44.112 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:11:44.113 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:11:44.113 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:11:44.114 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:11:44.115 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:11:54.544 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:11:54.946 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:11:54.951 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:11:54.953 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:11:54.953 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:11:54.955 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:11:54.955 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:12:05.839 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:12:05.849 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:12:05.851 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:12:05.851 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:12:05.852 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:12:05.852 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:12:16.308 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:12:16.749 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:12:16.757 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:12:16.759 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:12:16.759 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:12:16.761 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:12:16.761 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:12:27.228 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:12:27.640 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:12:27.653 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:12:27.655 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:12:27.655 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:12:27.656 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:12:27.657 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:12:38.280 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:12:38.731 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:12:38.738 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:12:38.739 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:12:38.740 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:12:38.741 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:12:38.741 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:12:49.189 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:12:49.687 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:12:49.691 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:12:49.692 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:12:49.693 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:12:49.694 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:12:49.694 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:13:00.190 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:13:00.860 | INFO     | __main__:run_strategy:89 - Timestamps not aligned: idx=2025-08-20 10:12:00, ce=2025-08-20 10:12:00, pe=2025-08-20 10:11:00
+2025-08-20 10:13:11.317 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:13:11.790 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:13:11.798 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:13:11.799 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:13:11.799 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:13:11.801 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:13:11.801 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:13:22.284 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:13:22.743 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:13:22.748 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:13:22.749 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:13:22.749 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:13:22.750 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:13:22.750 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:13:33.197 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:13:33.650 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:13:33.658 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:13:33.659 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:13:33.659 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:13:33.660 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:13:33.660 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:13:44.087 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:13:44.505 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:13:44.509 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:13:44.510 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:13:44.510 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:13:44.511 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:13:44.511 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:13:54.945 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:13:55.335 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:13:55.340 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:13:55.341 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:13:55.341 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:13:55.342 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:13:55.343 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:14:06.384 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:14:06.389 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:14:06.390 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:14:06.390 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:14:06.392 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:14:06.392 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:14:16.944 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:14:17.738 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:14:17.745 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:14:17.746 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:14:17.746 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:14:17.748 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:14:17.748 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:14:28.257 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:14:28.822 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:14:28.830 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:14:28.831 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:14:28.831 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:14:28.833 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:14:28.833 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:14:39.515 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:14:39.955 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:14:39.959 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:14:39.960 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:14:39.960 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:14:39.962 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:14:39.962 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:14:50.471 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:14:51.071 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:14:51.076 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:14:51.077 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:14:51.077 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:14:51.078 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:14:51.078 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:15:02.030 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:15:02.037 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:15:02.038 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:15:02.038 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:15:02.040 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:15:02.040 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:15:12.600 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:15:13.069 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:15:13.074 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:15:13.074 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:15:13.075 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:15:13.077 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:15:13.077 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:15:23.594 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:15:24.043 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:15:24.049 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:15:24.050 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:15:24.050 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:15:24.052 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:15:24.053 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:15:34.640 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:15:35.087 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:15:35.092 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:15:35.093 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:15:35.094 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:15:35.095 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:15:35.095 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:15:46.448 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:15:47.079 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:15:47.088 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:15:47.090 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:15:47.090 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:15:47.092 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:15:47.092 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:15:57.586 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:15:58.039 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:15:58.044 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:15:58.044 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:15:58.045 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:15:58.046 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:15:58.046 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:16:09.029 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:16:09.034 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:16:09.035 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:16:09.035 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:16:09.037 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:16:09.037 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:16:19.491 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:16:19.944 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:16:19.949 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:16:19.949 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:16:19.950 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:16:19.951 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:16:19.951 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:16:30.387 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:16:30.821 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:16:30.829 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:16:30.830 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:16:30.830 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:16:30.831 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:16:30.831 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:16:41.325 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:16:41.763 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:16:41.769 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:16:41.770 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:16:41.770 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:16:41.772 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:16:41.772 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:16:52.270 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:16:52.838 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:16:52.845 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:16:52.847 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:16:52.847 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:16:52.848 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:16:52.848 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:17:03.889 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:17:03.895 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:17:03.896 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:17:03.897 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:17:03.898 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:17:03.898 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:17:14.513 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:17:15.007 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:17:15.012 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:17:15.013 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:17:15.013 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:17:15.014 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:17:15.015 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:17:25.769 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:17:26.445 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:17:26.450 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:17:26.451 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:17:26.451 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:17:26.452 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:17:26.453 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:17:37.069 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:17:37.563 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:17:37.569 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:17:37.570 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:17:37.571 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:17:37.572 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:17:37.572 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:17:48.191 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:17:49.241 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:17:49.246 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:17:49.246 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:17:49.247 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:17:49.247 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:17:49.248 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:18:00.261 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:18:01.337 | INFO     | __main__:run_strategy:89 - Timestamps not aligned: idx=2025-08-20 10:17:00, ce=2025-08-20 10:17:00, pe=2025-08-20 10:16:00
+2025-08-20 10:18:11.954 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:18:13.048 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:18:13.055 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:18:13.057 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:18:13.058 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:18:13.063 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:18:13.063 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:18:23.907 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:18:24.500 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:18:24.530 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:18:24.531 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:18:24.532 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:18:24.533 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:18:24.533 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:18:35.555 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:18:36.363 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:18:36.369 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:18:36.371 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:18:36.371 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:18:36.372 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:18:36.372 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:18:48.146 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:18:48.734 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:18:48.738 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:18:48.739 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:18:48.739 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:18:48.740 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:18:48.740 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:18:59.527 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:19:00.112 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:19:00.117 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:19:00.118 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:19:00.118 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:19:00.119 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:19:00.119 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:19:12.555 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:19:12.562 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:19:12.563 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:19:12.563 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:19:12.564 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:19:12.565 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:19:24.154 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:19:25.782 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:19:25.787 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:19:25.788 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:19:25.788 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:19:25.789 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:19:25.790 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:19:36.683 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:19:37.575 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:19:37.580 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:19:37.581 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:19:37.581 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:19:37.582 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:19:37.583 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:19:50.321 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:19:51.426 | INFO     | candledata:insert_instrument_bulk:62 - ⚠ No new rows to insert for NIFTY
+2025-08-20 10:19:51.431 | INFO     | __main__:run_strategy:97 - initial_order_status = True
+2025-08-20 10:19:51.432 | INFO     | __main__:run_strategy:209 - open_orders=[]
+2025-08-20 10:19:51.432 | INFO     | __main__:run_strategy:244 - Entering main tracking loop until end time: 15:30:00
+2025-08-20 10:19:51.433 | INFO     | __main__:run_strategy:268 - Checking re-entry after closed order NIFTY21AUG25C24950
+2025-08-20 10:19:51.433 | INFO     | __main__:run_strategy:275 - rf_check =False
+2025-08-20 10:20:01.823 | ERROR    | __main__:run_task:463 - Loop Interrupted : Exiting
